@@ -1,0 +1,452 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "When sparse principal submatrices obey the semicircle law"
+  description: "Let A be deterministic real symmetric of order n with zero diagonal and n⁻¹tr(A²)→s>0. Divide a uniform principal submatrix of order k→∞ by √q, where q=k/n→0. Its empirical law converges weakly in probability to the semicircle of variance s exactly when row energies approach s in mean absolute deviation and squared entry and eigenvalue tails divided by n vanish above every positive multiple of √q and 1/√q respectively. For fixed real p>2 we characterize joint weak convergence in probability and convergence of the expected absolute p-th moment to the corresponding semicircle moment. We apply these tests to shared and conditional recovery for real constant-diagonal Parseval frames of limiting aspect in (0,1), with uniform k-row erasures independent of a white input. Lean proves 14 of 14 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/when-sparse-principal-submatrices-obey-semicircle-law"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "math.FA", "cs.IT"]
+  msc2020: ["60B20", "42C15", "94A12"]
+
+sources:
+  - title: "When sparse principal submatrices obey the semicircle law"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25848831"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25848831"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The written proof of the theorems formalized here. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/when-sparse-principal-submatrices-obey-semicircle-law."
+  - title: "The repeated-basis exception to the moment criterion for shared residual decoding"
+    authors:
+      - "Tyler B. Hughes"
+    id: "residual-autoencoder-early-ex-split-8816f47c5665-synthesis"
+    type: paper
+    location: "Unpublished study by Tyler B. Hughes"
+    relationship: independently-proves
+    author_endorsement: participated
+    note: "The same recovery iteration when the size-biased number of erased coordinates converges in law. Here this number tends to infinity and its share of all coordinates tends to zero. Its spectral formula writes the loss through the spectrum of the erased block. The supporting theorems exitError_eq and gram_block prove this identity for one erased set and every white input law. The identifier is the name of the finding."
+  - title: "A universal correction for rare erasures in shared early-exit reconstruction"
+    authors:
+      - "Tyler B. Hughes"
+    id: "residual-autoencoder-early-ex-split-8816f47c5665-disprove"
+    type: paper
+    location: "Unpublished study by Tyler B. Hughes"
+    relationship: independently-proves
+    author_endorsement: participated
+    note: "The same recovery iteration with four steps and n = 2d. It characterizes bounded loss through the third moment of the size-biased number of erased coordinates. Here this number tends to infinity. Its spectral formula writes the loss through the spectrum of the erased block. The supporting theorems exitError_eq and gram_block prove this identity for one erased set and every white input law. The identifier is the name of the finding."
+  - title: "The Statistical Restricted Isometry Property and the Wigner Semicircle Distribution of Incoherent Dictionaries"
+    authors:
+      - "Shamgar Gurevich"
+      - "Ronny Hadani"
+    id: "https://arxiv.org/abs/0903.3627"
+    type: paper
+    location: "https://arxiv.org/abs/0903.3627"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "For a disjoint union of incoherent orthonormal bases in complex prime dimension r, with coherence at most a fixed multiple of 1/√r and the number of bases tending to infinity, Gurevich and Hadani obtain the standard semicircle limit in probability for √(r/k)(G[S,S]−I). Here G is the Gram matrix and S is a uniform subset of size k on the scale r^(1−ε), with fixed 0<ε<1. The theorem semicircle_criterion extends the real case of this limit to arbitrary symmetric matrices with zero diagonal and adds the converse. The Lean files do not show that these dictionaries satisfy the conditions (R), (E) and (F)."
+  - title: "Random Matrices from Linear Codes and the Convergence to Wigner's Semicircle Law"
+    authors:
+      - "Chin Hei Chan"
+      - "Maosheng Xiong"
+    id: "https://arxiv.org/abs/1907.00323"
+    type: paper
+    location: "https://arxiv.org/abs/1907.00323"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Chan and Xiong obtain the standard semicircle limit in probability for √(r/k)(G[S,S]−I) for linear codes of length r and dual distance at least five. Here G is the Gram matrix of unit character vectors and S consists of k distinct uniformly sampled words, with k and r/k both tending to infinity. The theorem semicircle_criterion extends the case of binary codes to arbitrary symmetric matrices with zero diagonal and adds the converse. The Lean files do not show that these codes satisfy the conditions (R), (E) and (F)."
+  - title: "An observation about submatrices"
+    authors:
+      - "Sourav Chatterjee"
+      - "Michel Ledoux"
+    id: "https://arxiv.org/abs/0808.2521"
+    type: paper
+    location: "arXiv:0808.2521"
+    relationship: background
+    author_endorsement: n/a
+    note: "This work shows that the spectral distribution of a random principal submatrix concentrates around its mean. It does not identify the mean."
+  - title: "Spectrum Estimation from a Few Entries"
+    authors:
+      - "Ashish Khetan"
+      - "Sewoong Oh"
+    id: "https://arxiv.org/abs/1703.06327"
+    type: paper
+    location: "arXiv:1703.06327"
+    relationship: background
+    author_endorsement: n/a
+    note: "Estimates Schatten norms of a matrix from sampled entries. No limiting spectral law of a principal submatrix is stated."
+  - title: "Necessary and Sufficient Conditions for Convergence to the Semicircle Distribution"
+    authors:
+      - "Calvin Wooyoung Chin"
+    id: "https://arxiv.org/abs/2105.09519"
+    type: paper
+    location: "arXiv:2105.09519"
+    relationship: background
+    author_endorsement: n/a
+    note: "This work is a criterion with row variances for symmetric random matrices with independent entries. Here the matrix is deterministic and only the index set is random."
+  - title: "Wigner law for matrices with dependent entries - a perturbative approach"
+    authors:
+      - "T. Krajewski"
+      - "A. Tanasa"
+      - "D. L. Vu"
+    id: "https://arxiv.org/abs/1609.01873"
+    type: paper
+    location: "Journal of Physics A 50 (2017), 16LT02; arXiv:1609.01873"
+    relationship: background
+    author_endorsement: n/a
+    note: "A semicircle law for random matrices with dependent entries under conditions on their joint cumulants."
+  - title: "Random Band and Block Matrices with Correlated Entries"
+    authors:
+      - "Riccardo Catalano"
+      - "Michael Fleermann"
+      - "Werner Kirsch"
+    id: "https://arxiv.org/abs/2202.04707"
+    type: paper
+    location: "arXiv:2202.04707"
+    relationship: background
+    author_endorsement: n/a
+    note: "Semicircle laws for random band and block matrices with correlated entries."
+  - title: "A necessary and sufficient condition for the semicircle law"
+    authors:
+      - "V. Girko"
+      - "W. Kirsch"
+      - "A. Kutzelnigg"
+    id: "https://doi.org/10.1515/rose.1994.2.2.195"
+    type: paper
+    location: "https://doi.org/10.1515/rose.1994.2.2.195"
+    relationship: background
+    author_endorsement: n/a
+    note: "Connects a semicircle law with the Lindeberg condition. Only the zbMATH summary was read."
+  - title: "Theory of random determinants"
+    authors:
+      - "V. L. Girko"
+    id: "https://doi.org/10.1007/978-94-009-1858-0"
+    type: book
+    location: "doi:10.1007/978-94-009-1858-0"
+    relationship: background
+    author_endorsement: n/a
+    note: "A book with limit theorems for random matrices with independent elements. Only the zbMATH review was read."
+  - title: "Stable laws and domains of attraction in free probability theory"
+    authors:
+      - "Hari Bercovici"
+      - "Vittorino Pata"
+    id: "https://arxiv.org/abs/math/9905206"
+    type: paper
+    location: "Annals of Mathematics 149 (1999), 1023–1060; arXiv:math/9905206"
+    relationship: background
+    author_endorsement: n/a
+    note: "Limit laws of sums of free random variables, with the semicircle law among them. The paper has an appendix by Philippe Biane."
+  - title: "Rates of convergence in the free central limit theorem"
+    authors:
+      - "Makoto Maejima"
+      - "Noriyoshi Sakuma"
+    id: "https://arxiv.org/abs/2210.05516"
+    type: paper
+    location: "arXiv:2210.05516"
+    relationship: background
+    author_endorsement: n/a
+    note: "Speed of convergence of free sums to the semicircle law."
+  - title: "Asymptotic Distribution of Bernoulli Quadratic Forms"
+    authors:
+      - "Bhaswar B. Bhattacharya"
+      - "Somabha Mukherjee"
+      - "Sumit Mukherjee"
+    id: "https://arxiv.org/abs/1912.12276"
+    type: paper
+    location: "arXiv:1912.12276"
+    relationship: background
+    author_endorsement: n/a
+    note: "Sparse limit laws for the number of edges of a graph between independently selected vertices. One corollary characterizes Poisson limits. The Lean files state no limit law of this kind."
+  - title: "Noncommutative Burkholder/Rosenthal inequalities II: applications"
+    authors:
+      - "Marius Junge"
+      - "Quanhua Xu"
+    id: "https://arxiv.org/abs/0705.1952"
+    type: paper
+    location: "arXiv:0705.1952"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "This work bounds the norms of centered sums of independent noncommutative random variables for finite orders p ≥ 2. The supporting theorem rosenthal_centered is a case of such a bound, for even integer powers and rank-one matrices with independent selectors of probability at most 1/2. It has a proof of its own."
+  - title: "Frame Moments and Welch Bound with Erasures"
+    authors:
+      - "Marina Haikin"
+      - "Ram Zamir"
+      - "Matan Gavish"
+    id: "https://arxiv.org/abs/1801.04548"
+    type: paper
+    location: "arXiv:1801.04548"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "This work bounds the moments of randomly erased frames through order four, with equality at order two for uniform tight frames. The supporting theorems mean_sq_sample and rowEnergy_frameArray compute the centered second moment for these frames at a fixed number of erased coordinates, with a proof of their own."
+  - title: "Analog Coding Frame-work"
+    authors:
+      - "Marina Haikin"
+    id: "https://arxiv.org/abs/1809.07315"
+    type: paper
+    location: "arXiv:1809.07315 (thesis)"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "This work bounds the moments of randomly erased frames through order four, with equality at order two for uniform tight frames. The supporting theorems mean_sq_sample and rowEnergy_frameArray compute the centered second moment for these frames at a fixed number of erased coordinates, with a proof of their own."
+  - title: "Moments of Subsets of General Equiangular Tight Frames"
+    authors:
+      - "Marina Haikin"
+      - "Ram Zamir"
+    id: "https://arxiv.org/abs/2107.00888"
+    type: paper
+    location: "arXiv:2107.00888"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Expands the moments of random subsets of equiangular tight frames by the number of distinct indices. It lists the second moment among the first ones. The supporting theorems mean_sq_sample and rowEnergy_frameArray compute the centered second moment for these frames at a fixed number of erased coordinates, with a proof of their own."
+  - title: "Random Subsets of Structured Deterministic Frames have MANOVA Spectra"
+    authors:
+      - "Marina Haikin"
+      - "Ram Zamir"
+      - "Matan Gavish"
+    id: "https://doi.org/10.1073/pnas.1700203114"
+    type: paper
+    location: "Proceedings of the National Academy of Sciences (2017), doi:10.1073/pnas.1700203114"
+    relationship: background
+    author_endorsement: n/a
+    note: "Numerical evidence for a common limiting spectrum of random subsets of structured frames, when a fixed share of the vectors is kept. The arXiv version is arXiv:1701.01211."
+  - title: "Asymptotic Frame Theory for Analog Coding"
+    authors:
+      - "Marina Haikin"
+      - "Matan Gavish"
+      - "Dustin G. Mixon"
+      - "Ram Zamir"
+    id: "https://arxiv.org/abs/2108.12618"
+    type: paper
+    location: "arXiv:2108.12618"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "A survey of frames for coding with erasures and of the spectra of their random subsets. It computes the expected second moment of a random subset of a unit norm tight frame. Its Theorem 10.1 bounds the moments of orders two, three and four of a random subset of a unit norm frame from below, with equality at order two exactly for tight frames. The supporting theorems mean_sq_sample and rowEnergy_frameArray compute the centered second moment for real tight frames of this kind at a fixed number of erased coordinates, with a proof of their own."
+  - title: "Generic MANOVA limit theorems for products of projections"
+    authors:
+      - "Dmitriy Kunisky"
+    id: "https://arxiv.org/abs/2301.09543"
+    type: paper
+    location: "arXiv:2301.09543"
+    relationship: background
+    author_endorsement: n/a
+    note: "Limit theorems for the spectrum of a product of two projections, one of them random with a fixed density. Here the density tends to zero."
+  - title: "Kesten-McKay law for random subensembles of Paley equiangular tight frames"
+    authors:
+      - "Mark Magsino"
+      - "Dustin G. Mixon"
+      - "Hans Parshall"
+    id: "https://arxiv.org/abs/1905.04360"
+    type: paper
+    location: "arXiv:1905.04360"
+    relationship: background
+    author_endorsement: n/a
+    note: "The limiting spectral law of random subensembles of Paley frames for a fixed selection probability."
+  - title: "Sharp erasure Welch bounds of orders five and six"
+    authors:
+      - "Yitzchak Shmalo"
+    id: "https://doi.org/10.5281/zenodo.25690762"
+    type: paper
+    location: "Zenodo (2026), doi:10.5281/zenodo.25690762"
+    relationship: background
+    author_endorsement: n/a
+    note: "Exact formulas for the fifth and sixth moments of randomly erased unit norm tight frames, and lower bounds."
+  - title: "Which tight frames have random subframes with the MANOVA spectrum"
+    authors:
+      - "Yitzchak Shmalo"
+    id: "https://doi.org/10.5281/zenodo.25690616"
+    type: paper
+    location: "Zenodo (2026), doi:10.5281/zenodo.25690616"
+    relationship: background
+    author_endorsement: n/a
+    note: "For unit norm tight frames of n vectors in dimension d with n→∞ and d/n→γ in (0,1), keep vectors independently at a fixed Bernoulli rate in (0,1). Shmalo proves that the spectral distribution of Y = (d/n) times the kept frame operator converges in probability to the corresponding MANOVA law if and only if n⁻¹ times the sum of |⟨vᵢ,vⱼ⟩|⁴ over distinct ordered pairs tends to zero. Here the sampled share tends to zero, the limit is the semicircle law, and semicircle_criterion is for arbitrary symmetric matrices with zero diagonal."
+  - title: "Optimality and Rigidity of the MANOVA Law for Random Subframes"
+    authors:
+      - "Luca Blanchi"
+    id: "https://hexagonmath.org/abs/2612.09655"
+    type: paper
+    location: "Hexagon 2612.09655"
+    relationship: background
+    author_endorsement: n/a
+    note: "Extremal properties of the MANOVA law among the limiting spectra of random subframes of a fixed share."
+  - title: "Frames, Graphs and Erasures"
+    authors:
+      - "Bernhard G. Bodmann"
+      - "Vern I. Paulsen"
+    id: "https://arxiv.org/abs/math/0406134"
+    type: paper
+    location: "arXiv:math/0406134"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Compares frames by the largest operator norm of the error for a few erasures. It finds this norm as the largest eigenvalue of the erased block of the projection. The supporting theorem gram_block is an identity of this kind for every spectral sum, with a proof of its own."
+  - title: "An ETF view of Dropout regularization"
+    authors:
+      - "Dor Bank"
+      - "Raja Giryes"
+    id: "https://arxiv.org/abs/1810.06049"
+    type: paper
+    location: "arXiv:1810.06049"
+    relationship: background
+    author_endorsement: n/a
+    note: "Connects dropout in autoencoders with equiangular tight frames."
+  - title: "Average-Case Acceleration Through Spectral Density Estimation"
+    authors:
+      - "Fabian Pedregosa"
+      - "Damien Scieur"
+    id: "https://arxiv.org/abs/2002.04756"
+    type: paper
+    location: "Proceedings of Machine Learning Research 119 (ICML 2020); arXiv:2002.04756"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "This work writes the expected squared error of a gradient method on random quadratic problems as an integral of the squared residual polynomial against the expected spectral distribution. The supporting theorem exitError_eq is an identity of this kind for one erased set and a white input, with a proof of its own. The methods of the paper minimize one final error, not several exits with common steps."
+  - title: "Only Tails Matter: Average-Case Universality and Robustness in the Convex Regime"
+    authors:
+      - "Leonardo Cunha"
+      - "Gauthier Gidel"
+      - "Fabian Pedregosa"
+      - "Damien Scieur"
+      - "Courtney Paquette"
+    id: "https://arxiv.org/abs/2206.09901"
+    type: paper
+    location: "arXiv:2206.09901"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "This work writes the expected squared error of a first-order method on random quadratic problems as an integral of the squared residual polynomial against the expected spectral distribution. There the initial error is independent of the matrix, and its second moment matrix is a multiple of the identity. The supporting theorem exitError_eq is an identity of this kind for one erased set and every white input law, with a proof of its own. The work also gives average-case rates as the number of steps grows, for a prescribed tail of the spectrum. Here the number of steps is fixed."
+  - title: "Accelerated Landweber iterations for the solution of ill-posed equations"
+    authors:
+      - "Martin Hanke"
+    id: "https://doi.org/10.1007/BF01385727"
+    type: paper
+    location: "Numerische Mathematik 60 (1991), 341–373"
+    relationship: background
+    author_endorsement: n/a
+    note: "Convergence orders of iterations with polynomial residuals for ill-posed equations. The paper was not read. It is described from its citation in the paper by Wolfgang Erb."
+  - title: "Accelerated Landweber methods based on co-dilated orthogonal polynomials"
+    authors:
+      - "Wolfgang Erb"
+    id: "https://doi.org/10.1007/s11075-014-9842-z"
+    type: paper
+    location: "https://doi.org/10.1007/s11075-014-9842-z"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "The introduction writes the error of the Landweber iteration with a constant step as a residual polynomial of the operator applied to the solution. The supporting theorem recovery_eq is an identity of this kind for the recovery iteration with arbitrary steps, with a proof of its own. The paper changes a recurrence of residual polynomials to improve the decay of the error for ill-posed equations as the number of steps grows. The arXiv version, arXiv:1206.1950, was read."
+  - title: "On the Link Between Optimization and Polynomials, Part 4"
+    authors:
+      - "Fabian Pedregosa"
+    id: "https://fa.bianp.net/blog/2021/no-momentum/"
+    type: web discussion
+    location: "https://fa.bianp.net/blog/2021/no-momentum/"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "This page shows that gradient steps with chosen step sizes multiply the first error by a product of linear factors in the matrix, one for each step. The supporting theorem recovery_eq is an identity of this kind for the recovery iteration, with a proof of its own. The page matches these factors with a Chebyshev polynomial. This controls the last error on an interval and not several exits under one random spectrum."
+  - title: "Spectral distribution of random matrices from mutually unbiased bases"
+    authors:
+      - "Chin-Hei Chan"
+      - "Mao-Sheng Xiong"
+    id: "https://arxiv.org/abs/1912.10031"
+    type: paper
+    location: "https://arxiv.org/abs/1912.10031"
+    relationship: background
+    author_endorsement: n/a
+    note: "The abstract describes a Marchenko–Pastur law for samples from mutually unbiased bases. Only the abstract was read."
+  - title: "The Log-Determinant Deficit of Random Subframes"
+    authors:
+      - "Luca Blanchi"
+    id: "https://hexagonmath.org/abs/2612.09656"
+    type: paper
+    location: "https://hexagonmath.org/abs/2612.09656"
+    relationship: background
+    author_endorsement: n/a
+    note: "The abstract compares expected log determinants for uniform subframes. Only the abstract was read."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "SemicircleCriterionSparseRandomPrincipalSubmatrices"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "SemicircleCriterionSparseRandomPrincipalSubmatrices/Verify.lean"
+  sanity_file: "SemicircleCriterionSparseRandomPrincipalSubmatrices/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 14
+  exact_claims: 16
+  total_claims: 16
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations:
+  - title: "Formalizing the Semicircle Law in Lean"
+    id: "https://github.com/FredRaj3/SemicircleLaw"
+    relationship: independent
+    note: "A Lean project by Haoyan Jiang, Richard Oh, Fred Rajasekaran, Kiran Sun and Paul Yoon. Its goal is Wigner's semicircle law for random matrices with independent entries, by the moment method. Here the matrix is deterministic and the index set is random. No code is shared."
+  - title: "FramesLean: machine-checked results on frames (v1.9.0)"
+    id: "https://doi.org/10.5281/zenodo.24987008"
+    relationship: independent
+    note: "A Lean package by Ethan Hendren on the least minors of Parseval frames. None of the present theorems is among its results according to its record, and no code is shared."
+
+status:
+  scope: "All 14 compared statements, without an external hypothesis."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the library theorems."
+      prompting_notes: "One AI system wrote the formal statements and the proofs from the written proof."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The sizes n and k are sequences indexed by the natural numbers, and a subsequence is again such a sequence. The mean over S is the plain average over all subsets with exactly k elements, for k ≤ n. The definitions accept all natural numbers k and n and all sets S, and division by zero in ℝ gives 0. The normalized losses have their sampling meaning for 1 ≤ k ≤ n, and the loss of a fixed set S if also |S| = k. The limit theorems concern sequences with 1 ≤ k ≤ n, and theorem 6 also covers the loss formulas at the other values. Eigenvalues are the real roots of the characteristic polynomial with multiplicity. The input enters through its law ν, which may change along the sequence. The shared loss averages over S and integrates over the input separately, which is the expectation for an input independent of S. The steps and the roots t are infinite sequences of which only the first entries enter. A bound o(1 + D_p + H_p) is stated as a ratio that tends to 0. The infima J_q, J_q(S) and B_m are defined as infima, and theorems 6 and 7 show that they are attained. The inner upper limit in the third tightness condition is taken in [0,∞]."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "SemicircleCriterionSparseRandomPrincipalSubmatrices"
+  theorems:
+    - name: "semicircle_criterion"
+      informal: "Notation for all fourteen theorems: 1 ≤ k ≤ n, k → ∞ and q = k/n → 0. S is a uniform k-subset of the indices. A is a deterministic real symmetric n × n matrix with zero diagonal and (1/n) tr A² → s > 0. r_i = Σ_j A_ij², X = √q A, C = A/√q, Y = C[S,S], μ is the empirical spectral measure of Y, and σ_s is the semicircle law of variance s. (R) says (1/n) Σ_i |r_i − s| → 0. (E) says (1/n) Σ_ij A_ij² 1{|A_ij| > ε√q} → 0 and (F) says (1/n) Σ_j λ_j(A)² 1{|λ_j(A)| > ε/√q} → 0, both for every ε > 0. M_p = ∫|x|^p dμ, b_p = ∫|x|^p dσ_s, D_p = (q²/k) Σ_ij |C_ij|^p, H_p = (1/k) tr|X|^p and Z_p(S) = (1/k) Σ_{i,j∈S} |C_ij|^p. For frames, E is a real n × d matrix with 1 ≤ d < n, EᵀE = I, P = EEᵀ has constant diagonal a = d/n → α in (0,1), A = P − aI and s = α(1−α). The input x is centered with covariance I and independent of S. The coordinates in S are erased by M, and z_0 = 0, z_{j+1} = z_j + θ_j EᵀM(MEx − Ez_j). The loss is Σ_{j=2}^{m+1} w_j q^(1−j) E‖z_j − x‖²/k with m ≥ 2, w_j ≥ 0 and w_{m+1} > 0. J_q is its infimum over real steps common to all samples, and J_q(S) the infimum for fixed S with the mean over x only. Q_i(y) = Π_{b=1}^i (y − t_b), B_m is the minimum over real t of Σ_{i=1}^m w_{i+1} α² (1−α)^(−2i) ∫Q_i² dσ_s, c = w_{m+1}(1−α)^(−2m) and L_uv = |C_uv|^(2m)(α² + |P_uv|²). Theorem: The empirical spectral measure μ of Y converges to σ_s weakly in probability if and only if (R), (E) and (F) hold."
+    - name: "moment_criterion"
+      informal: "For each fixed real p > 2, the weak limit μ ⇒ σ_s in probability together with E M_p → b_p is equivalent to (1/n) Σ_i |r_i − s|^(p/2) → 0 and D_p + H_p → 0."
+    - name: "moment_decomposition"
+      informal: "For each fixed real p > 2, under (R), (E), (F) and uniformly bounded row energies, E|M_p − b_p − H_p − Z_p(S)| = o(1 + D_p + H_p). D_p and H_p may be unbounded."
+    - name: "moment_laplace"
+      informal: "Under the same hypotheses, for each fixed real t > 0, E exp(−t(M_p − b_p)) = exp(−t H_p − q² Σ_{i<j} (1 − exp(−2t|C_ij|^p/k))) + o(1). D_p and H_p may be unbounded."
+    - name: "moment_in_probability"
+      informal: "Under the same hypotheses, M_p → b_p in probability if and only if H_p → 0 and q² Σ_{i<j} min(1, |C_ij|^p/k) → 0."
+    - name: "optima_attained"
+      informal: "Let E be a real n × d matrix with EᵀE = I, let the input law be white, and let the weights w_2, …, w_{m+1} be nonnegative. For 1 ≤ k ≤ n the shared loss attains its infimum J_q over the steps, and for each sample S with |S| = k the loss of S attains its infimum J_q(S). The Lean theorem says the same of the formulas of both losses for all natural numbers n, d, k, m and all sets S. The shared formula is a mean over samples for 1 ≤ k ≤ n. The formula for a fixed S uses the given k, and it is the loss of a sample only if 1 ≤ k ≤ n and |S| = k. For k = 0 both formulas give 0, and for k > n the shared one gives 0."
+    - name: "limitOptimum_attained"
+      informal: "For 0 < α < 1, m ≥ 2, w_2, …, w_{m+1} ≥ 0 and w_{m+1} > 0, the infimum B_m is attained."
+    - name: "sharedOptimum_bounded_iff"
+      informal: "For frames under (E), J_q stays bounded if and only if D_{2m} stays bounded."
+    - name: "sharedOptimum_expansion"
+      informal: "For frames under (E) with bounded D_{2m}, J_q = B_m + c (q²/k) Σ_{u≠v} L_uv + o(1)."
+    - name: "sampleOptimum_expansion"
+      informal: "For frames under (E) with bounded D_{2m}, J_q(S) = B_m + c (1/k) Σ_{u,v∈S, u≠v} L_uv + o(1) in probability."
+    - name: "tightness_criterion"
+      informal: "For frames under (E) and p = 2m, three conditions are equivalent: J_q(S) is tight, Z_p(S) is tight, and lim_{t↓0} limsup q² Σ_{i<j} (1 − exp(−2t|C_ij|^p/k)) = 0."
+    - name: "sampleOptimum_expansion_of_tight"
+      informal: "For frames under (E), any one of the three conditions of tightness_criterion gives J_q(S) = B_m + c (1/k) Σ_{u,v∈S, u≠v} L_uv + o(1) in probability. D_{2m} may be unbounded."
+    - name: "rare_pairs"
+      informal: "There are frames with α = 1/2 under (E) for which, with m = 3, w_2 = w_3 = 0 and w_4 = 1, J_q(S) → 1/4 in probability while J_q → ∞. The same frames serve every choice of white input laws."
+    - name: "sparse_restrictions_and_erased_frames"
+      informal: "For one pair of sequences n, k this theorem states theorems 1 to 5 for every admissible sequence of matrices, and theorems 6 to 12 for the frames, inputs and weights of every admissible sequence under (E), with the further hypotheses of each theorem inside its part."

@@ -1,0 +1,1065 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "d12ef7181a42c0cb13171434fbf11db9985441db9fd5f54e8c3ebb848c5ece4c",
+      "source_lines": 10,
+      "reader_sha256": "41ff39b85388be0481910ddaea6ac55ff44f790d90ee02c14d0ef8229bf6215e",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "0a7a29af770514987efbe1fc47907049bad87ffa8eab19b97245588388bf51c5",
+      "source_lines": 447,
+      "reader_sha256": "a5e6046138b9c0a75873420bdeec4c2035d36c5ef9128a5347d2c9527eab62a5",
+      "reader_lines": 449,
+      "summary": "reader prose normalized; reader checksum note added"
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Defs.lean",
+      "source_sha256": "45f4fb324f3ad48694e29fec50c6e791c4cc150e744c4042458059706c497f7f",
+      "source_lines": 281,
+      "reader_sha256": "45f4fb324f3ad48694e29fec50c6e791c4cc150e744c4042458059706c497f7f",
+      "reader_lines": 281,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "cdc38175a8a9d9d20e7accfa235ba4db3fbc8e0a2708d43424acf23573121eb1",
+      "dossier_code_sha256": "ae472541c1dfc74bc20eefdbec36a0a8966c03d0cb5fc7c48468e6430cf6a0a1",
+      "dossier_doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          129,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Edges.lean",
+      "source_sha256": "77c5d73d9bf9e1a091f33b7ce0fd78eaccb55717d9884fc68a9d99dc27e98333",
+      "source_lines": 267,
+      "reader_sha256": "77c5d73d9bf9e1a091f33b7ce0fd78eaccb55717d9884fc68a9d99dc27e98333",
+      "reader_lines": 267,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "ad8dde98e46bf17755afa8322934dfdcecad8e3e1088b4bd8cb22946436f2344",
+      "dossier_code_sha256": "1e7cbd46adbf48a4bc113fdca6afdb0b0359e8b58b76c5fc9b60b5aa11f07f96",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "mod_doc"
+        ],
+        [
+          153,
+          false,
+          "mod_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Examples.lean",
+      "source_sha256": "39494a38a39e40d5497f937e325836a495f014b16b962f9b469ca34d1eceb543",
+      "source_lines": 171,
+      "reader_sha256": "39494a38a39e40d5497f937e325836a495f014b16b962f9b469ca34d1eceb543",
+      "reader_lines": 171,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "505e9a812ec81438e63c3e591dbdc71cb9eed074731133b798e17c0d94592dd3",
+      "dossier_code_sha256": "3d4ac3ddd5a1cac39262e2e53cadb2472d0bf09957a24736982e40a706b510d3",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Fixed.lean",
+      "source_sha256": "9bb09cd2d0b77825cfc8988cf4f90ba127d426ef2af183873c32708dd4cbd23a",
+      "source_lines": 297,
+      "reader_sha256": "9bb09cd2d0b77825cfc8988cf4f90ba127d426ef2af183873c32708dd4cbd23a",
+      "reader_lines": 297,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0578f481d7a5c0ee87d92014f2f1e7e1f9bfc6a0909224c997614fd378f914cf",
+      "dossier_code_sha256": "a6338ed313a13f132ed0c64c6c3b76c849936ab289f56832ce28f3f2c3914cda",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "mod_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Main.lean",
+      "source_sha256": "93d464a5eecfb424e3d7d6675e1e5e2ec1f494403bfd8913c934c33aa554f98b",
+      "source_lines": 250,
+      "reader_sha256": "93d464a5eecfb424e3d7d6675e1e5e2ec1f494403bfd8913c934c33aa554f98b",
+      "reader_lines": 250,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1093f98630e85f6ae0464103caeb8d962689e31ac8eeca726d89b11476c6fa21",
+      "dossier_code_sha256": "2d0dd546af793465180740533e20f490281859431afdad4dc2fef5e5cf2b06f6",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "mod_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Match.lean",
+      "source_sha256": "526df32329be33e8fec357a256855741ed716f89c733ece69934b4854456bebd",
+      "source_lines": 419,
+      "reader_sha256": "526df32329be33e8fec357a256855741ed716f89c733ece69934b4854456bebd",
+      "reader_lines": 419,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "9cbdc6284b24af96574e3f274da033025378806123d393b54e31f7546ba1a385",
+      "dossier_code_sha256": "2cce47f9ad43533601825eaa82759e3265dc4edcd6d748227329eeca4ae04716",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "mod_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "mod_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          264,
+          false,
+          "mod_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Pad.lean",
+      "source_sha256": "893adcfa7668d1675b8f835b4fa7d9d5e1cb9b36bfc3c63098d30f55767f0b45",
+      "source_lines": 322,
+      "reader_sha256": "893adcfa7668d1675b8f835b4fa7d9d5e1cb9b36bfc3c63098d30f55767f0b45",
+      "reader_lines": 322,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "510a2943d0f0626070a5daf35ca784843768879525939c134ebe2c397fcb4551",
+      "dossier_code_sha256": "060476ab0f031f8818aa91e1e8a6aa1573b2fef66b2cf1fa7ca9dd64d5b8ef82",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "mod_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/RareValue.lean",
+      "source_sha256": "27ff822ea9ebf8201aa2745db0075aee2cee2231efc9ae3bc0a509b58f5f1fe0",
+      "source_lines": 80,
+      "reader_sha256": "27ff822ea9ebf8201aa2745db0075aee2cee2231efc9ae3bc0a509b58f5f1fe0",
+      "reader_lines": 80,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5e0593f0ea647024a38900ddc7fec7752397faa803292e7ef513d8a323b17e9a",
+      "dossier_code_sha256": "83dee4bb7d0d0cbf842e3205bce478cff20fd21fa3a2b9704ffb6ace528f99ed",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Residual.lean",
+      "source_sha256": "ded9028e5b1092875572436e2fdd8f4c79a64853db70384d85013b5ab784519d",
+      "source_lines": 260,
+      "reader_sha256": "ded9028e5b1092875572436e2fdd8f4c79a64853db70384d85013b5ab784519d",
+      "reader_lines": 260,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "09b9fef324254b526a855b09c13f9f1626ffab7267aeec2f7a90f865fe00f1ea",
+      "dossier_code_sha256": "0044c74cd685331ccd2854e6cf03e90e4214085f0110a97b8a8fe72c8fc55bea",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "mod_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/SepEntry.lean",
+      "source_sha256": "dafca11b302d6b8fbdac65e9fc24f1584a1a566fbb141921db8cb07900ff8a41",
+      "source_lines": 314,
+      "reader_sha256": "dafca11b302d6b8fbdac65e9fc24f1584a1a566fbb141921db8cb07900ff8a41",
+      "reader_lines": 314,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a1c5003ce6fb3ef4c1e30025bd22dc90316bd8b13b1d0a56ca6e6ad9f1730e31",
+      "dossier_code_sha256": "16d083cebb7eba0b6a2da6b482926800d335ac928a5a73d23d8a6811049e0e58",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          189,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/SepSpec.lean",
+      "source_sha256": "419169d91d5814ca3a26166a0841c03cedc1e20870ecaeed6825bf34fd8bdc28",
+      "source_lines": 203,
+      "reader_sha256": "419169d91d5814ca3a26166a0841c03cedc1e20870ecaeed6825bf34fd8bdc28",
+      "reader_lines": 203,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a1e58c6b97edb5b1520ac0e6bfb9bcf54a9d1dbc6ee5ab6bedcaad1a67f91850",
+      "dossier_code_sha256": "de4f124802025164574544772436a0721d3372eb42d4cc656747026d9b1f590c",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Spectral.lean",
+      "source_sha256": "e62edab11b2d162826b44b9c4266607276d41ff0491a2645e7fa27c5208c9fc2",
+      "source_lines": 74,
+      "reader_sha256": "e62edab11b2d162826b44b9c4266607276d41ff0491a2645e7fa27c5208c9fc2",
+      "reader_lines": 74,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "cab76e7b24826bed657f73d9f6f89121c7ae048c575de75694fcfbff4a77510d",
+      "dossier_code_sha256": "ff8766e1be12f49f50723d605a2bcc65980a7edb3032beaa76c1093cb26c8c8d",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/TightPos.lean",
+      "source_sha256": "e4d41b468778dbf02f2cb44c2bd6f58b3d73fb41b062bcf425417767b6d8e03f",
+      "source_lines": 295,
+      "reader_sha256": "e4d41b468778dbf02f2cb44c2bd6f58b3d73fb41b062bcf425417767b6d8e03f",
+      "reader_lines": 295,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f954d290fd35dfe87ade66286ffeb3cc3bdb9c91544b0ece34829978f762bd43",
+      "dossier_code_sha256": "74d930a7b8a926fed79e75ed676911a1be5af22cc4f55baca7dc0c253c3b38d6",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          212,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/fidelity-packet-record.json",
+      "source_sha256": "79113688ddc68d881f609b6d860818c990bb54a4de329dedcb6c3d71d090a741",
+      "source_lines": 386,
+      "reader_sha256": "a74bd96a725a1dae00ae94e36df21684519a80aabd9dc29579de30da8f821e7c",
+      "reader_lines": 381,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/fidelity.json",
+      "source_sha256": "63c978664c3f3f78826966b458bfcfc9cc72582c5b130bdcf1ee4efe5dc5623a",
+      "source_lines": 962,
+      "reader_sha256": "fd68ef0394cb49b533e94544da41ec5209f470b2a582c15af6d35f242633dfbc",
+      "reader_lines": 945,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "SemicircleCriterionSparseRandomPrincipalSubmatrices/receipt.json",
+      "source_sha256": "6ccf41a0301e2e46b7c25e77de82087bfe0cdc7961fe6ff4999ed6d495a6a9fb",
+      "source_lines": 9823,
+      "reader_sha256": "cddb6d8dd099ab1df2ee3ab62bf6d7e9296a6b1235e6d6a0d13986568cf3e8d0",
+      "reader_lines": 9111,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "0840d5e9315300e66727f1bf6827653f8ad11fccabcce9511571e87921e0e6dc",
+      "source_lines": 452,
+      "reader_sha256": "1eccb4badf746355510d5af1512f290a6ad1e0be93f10148a580bb7fb3ba3931",
+      "reader_lines": 452,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

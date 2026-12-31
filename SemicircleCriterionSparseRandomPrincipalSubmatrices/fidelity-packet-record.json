@@ -1,0 +1,381 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "60aef07322c57b03bfd324524c934336d2396a6103caf1fd3d9b2e991db9ba3f",
+    "lake-manifest.json": "c0fe6762eff09db235d023f844386462972b5f712e6297ba1a3226990c0ec45c",
+    "lakefile.toml": "722b9d258c006ce66abbf22c74109a479bbd95d24924707bd666664a9a794279",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "2595eb63b3dce9f5cd16ef5143b1f53b3543bf35e358e1bff6a958362fa4ce8f",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.mk",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.rec",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.mk",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.rec",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at ENNReal"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frac",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+        "details": [
+          "Inv.inv",
+          "Inv.inv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained": "∃ (α : ℝ) (_ : α ∈ Set.Ioo 0 1) (m : ℕ) (w : ℕ → ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s) (p : ℝ) (_ : 2 < p), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A) (p : ℝ) (_ : 2 < p), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A) (p : ℝ) (_ : 2 < p), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A) (p : ℝ) (_ : 2 < p) (t : ℝ) (_ : 0 < t), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained": "∃ (n : ℕ) (d : ℕ) (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (_ : E.transpose * E = 1) (ν : MeasureTheory.Measure (Fin d → ℝ)) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite ν) (m : ℕ) (w : ℕ → ℝ) (_ : ∀ i ∈ Finset.Icc 2 (m + 1), 0 ≤ w i), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs": "True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (d : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α) (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)) (_ : ∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) (m : ℕ) (w : ℕ → ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) (ε : ℝ) (_ : 0 < ε), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (d : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α) (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)) (_ : ∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) (m : ℕ) (w : ℕ → ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (_ : (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ∨ (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ∨ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) (ε : ℝ) (_ : 0 < ε), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (d : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α) (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)) (_ : ∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) (m : ℕ) (w : ℕ → ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (d : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α) (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)) (_ : ∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) (m : ℕ) (w : ℕ → ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k), True",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (d : ℕ → ℕ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α) (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)) (_ : ∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) (m : ℕ) (w : ℕ → ℝ) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w) (_ : SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained": "7bdc146c52a150175378a9330494173a18c5bfa894827541ed68e466dfcf8c45",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion": "82fddcabb01cc33e3956227e678c408502870930d0e0ce64e8ff5e98cd85d942",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition": "f6fc60f5cd3f39bab0e32a75aeb9dd40d208451aaf634529679aa5ac15a795a7",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability": "e8a78981b3b66be42b73f8d6ae1593cc8c74effd57fcf288e6c0eedbd8e4db94",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace": "d968f61ce21d5d516992538647f6b68bcfd46d603466c6ee5a12e9c471acb8c0",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained": "0e7b2730f8b64f744405d64203a0696f4f5d3befbc2701722b9adfa1e0254217",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs": "694bbb70e014c2d4dfdc596cbf244cec4a5f438af67c99b28b40ca74303ecc0c",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion": "ef208f8fc5192aa97e0edcd474cb4fe2459a645e44d9e8cdb199a741d9d00b67",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight": "51f7ef68eb292a176438d25e3a9f2b2aa060c20da1e75aed64cd59978eefeeb4",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion": "881923c5178b1cf944fa89bb5e5eb06c6c07033d17b43a9244490f47dd23c62d",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff": "10aac0f6eadbbfdffc9e2c3b86348f6c338d49dddb2386cc916b6658197dcb0b",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion": "d649b9d5d7dfe91673e31739c2146b915ed446f33b85bdfe19d3ff1589fdaa8b",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames": "110ab4e1e1fb0bbd786672e5244b05da098d346e9efc7a6e84b58d7a72b3dd0a",
+      "SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion": "2681e2f39ae653444b9abc78bc07dc12d9316ae385b28724a8ec9df08fdd8b2c"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SemicircleCriterionSparseRandomPrincipalSubmatrices"
+}

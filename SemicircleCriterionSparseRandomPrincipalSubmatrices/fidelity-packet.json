@@ -1,0 +1,1088 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb",
+      "type": "{n : ℕ → ℕ} → (ℕ → ℕ) → ((j : ℕ) → Finset (Fin (n j)) → ℝ) → ℝ → Prop",
+      "value": "fun {n : ℕ → ℕ} (k : ℕ → ℕ) (W : (j : ℕ) → Finset (Fin (n j)) → ℝ) (c : ℝ) =>\n  ∀ (ε : ℝ),\n    0 < ε →\n      Filter.Tendsto\n        (fun (j : ℕ) =>\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb (k j)\n            {S : Finset (Fin (n j)) | ε < |W j S - c|})\n        Filter.atTop (nhds 0)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+      "type": "(n : ℕ → ℕ) → (ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → Prop",
+      "value": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) =>\n  ∀ (ε : ℝ),\n    0 < ε →\n      Filter.Tendsto\n        (fun (j : ℕ) =>\n          (∑ i : Fin (n j),\n              ∑ l : Fin (n j),\n                if ε * √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) < |A j i l| then\n                  A j i l ^ 2\n                else 0) /\n            ↑(n j))\n        Filter.atTop (nhds 0)",
+      "value_typed": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) =>\n  ∀ (ε : ℝ),\n    0 < ε →\n      Filter.Tendsto\n        (fun (j : ℕ) =>\n          (∑ i : Fin (n j),\n              ∑ l : Fin (n j),\n                if ε * √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) < |A j i l| then\n                  A j i l ^ 2\n                else 0) /\n            (↑(n j) : ℝ))\n        Filter.atTop (nhds 0)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "symm",
+              "type": "∀ (j : ℕ), (A j).IsSymm"
+            },
+            {
+              "binder": "explicit",
+              "name": "diag",
+              "type": "∀ (j : ℕ) (i : Fin (n j)), A j i i = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "pos",
+              "type": "0 < s"
+            },
+            {
+              "binder": "explicit",
+              "name": "trace",
+              "type": "Filter.Tendsto (fun (j : ℕ) => (A j * A j).trace / ↑(n j)) Filter.atTop (nhds s)",
+              "type_typed": "Filter.Tendsto (fun (j : ℕ) => (A j * A j).trace / (↑(n j) : ℝ)) Filter.atTop (nhds s)"
+            }
+          ],
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.mk",
+          "type": "∀ {n : ℕ → ℕ} {A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ} {s : ℝ},\n  (∀ (j : ℕ), (A j).IsSymm) →\n    (∀ (j : ℕ) (i : Fin (n j)), A j i i = 0) →\n      0 < s →\n        Filter.Tendsto (fun (j : ℕ) => (A j * A j).trace / ↑(n j)) Filter.atTop (nhds s) →\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "symm",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.symm",
+          "type": "∀ (j : ℕ), (A j).IsSymm"
+        },
+        {
+          "binder": "explicit",
+          "name": "diag",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.diag",
+          "type": "∀ (j : ℕ) (i : Fin (n j)), A j i i = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "pos",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.pos",
+          "type": "0 < s"
+        },
+        {
+          "binder": "explicit",
+          "name": "trace",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.trace",
+          "type": "Filter.Tendsto (fun (j : ℕ) => (A j * A j).trace / ↑(n j)) Filter.atTop (nhds s)",
+          "type_typed": "Filter.Tendsto (fun (j : ℕ) => (A j * A j).trace / (↑(n j) : ℝ)) Filter.atTop (nhds s)"
+        }
+      ],
+      "kind": "structure",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray",
+      "type": "(n : ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → ℝ → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq",
+      "type": "(ℕ → ℝ) → Prop",
+      "value": "fun (u : ℕ → ℝ) => ∃ (K : ℝ), ∀ (j : ℕ), |u j| ≤ K"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "one_le",
+              "type": "∀ (j : ℕ), 1 ≤ d j"
+            },
+            {
+              "binder": "explicit",
+              "name": "lt",
+              "type": "∀ (j : ℕ), d j < n j"
+            },
+            {
+              "binder": "explicit",
+              "name": "orthonormal",
+              "type": "∀ (j : ℕ), (E j).transpose * E j = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "diag",
+              "type": "∀ (j : ℕ) (i : Fin (n j)), (E j * (E j).transpose) i i = ↑(d j) / ↑(n j)",
+              "type_typed": "∀ (j : ℕ) (i : Fin (n j)), (E j * (E j).transpose) i i = (↑(d j) : ℝ) / (↑(n j) : ℝ)"
+            },
+            {
+              "binder": "explicit",
+              "name": "ratio",
+              "type": "Filter.Tendsto (fun (j : ℕ) => ↑(d j) / ↑(n j)) Filter.atTop (nhds α)",
+              "type_typed": "Filter.Tendsto (fun (j : ℕ) => (↑(d j) : ℝ) / (↑(n j) : ℝ)) Filter.atTop (nhds α)"
+            },
+            {
+              "binder": "explicit",
+              "name": "mem",
+              "type": "α ∈ Set.Ioo 0 1"
+            }
+          ],
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.mk",
+          "type": "∀ {n d : ℕ → ℕ} {E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ} {α : ℝ},\n  (∀ (j : ℕ), 1 ≤ d j) →\n    (∀ (j : ℕ), d j < n j) →\n      (∀ (j : ℕ), (E j).transpose * E j = 1) →\n        (∀ (j : ℕ) (i : Fin (n j)), (E j * (E j).transpose) i i = ↑(d j) / ↑(n j)) →\n          Filter.Tendsto (fun (j : ℕ) => ↑(d j) / ↑(n j)) Filter.atTop (nhds α) →\n            α ∈ Set.Ioo 0 1 → SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "one_le",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.one_le",
+          "type": "∀ (j : ℕ), 1 ≤ d j"
+        },
+        {
+          "binder": "explicit",
+          "name": "lt",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.lt",
+          "type": "∀ (j : ℕ), d j < n j"
+        },
+        {
+          "binder": "explicit",
+          "name": "orthonormal",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.orthonormal",
+          "type": "∀ (j : ℕ), (E j).transpose * E j = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "diag",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.diag",
+          "type": "∀ (j : ℕ) (i : Fin (n j)), (E j * (E j).transpose) i i = ↑(d j) / ↑(n j)",
+          "type_typed": "∀ (j : ℕ) (i : Fin (n j)), (E j * (E j).transpose) i i = (↑(d j) : ℝ) / (↑(n j) : ℝ)"
+        },
+        {
+          "binder": "explicit",
+          "name": "ratio",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.ratio",
+          "type": "Filter.Tendsto (fun (j : ℕ) => ↑(d j) / ↑(n j)) Filter.atTop (nhds α)",
+          "type_typed": "Filter.Tendsto (fun (j : ℕ) => (↑(d j) : ℝ) / (↑(n j) : ℝ)) Filter.atTop (nhds α)"
+        },
+        {
+          "binder": "explicit",
+          "name": "mem",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.mem",
+          "type": "α ∈ Set.Ioo 0 1"
+        }
+      ],
+      "kind": "structure",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame",
+      "type": "(n d : ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) → ℝ → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "one_le",
+              "type": "∀ (j : ℕ), 1 ≤ k j"
+            },
+            {
+              "binder": "explicit",
+              "name": "le",
+              "type": "∀ (j : ℕ), k j ≤ n j"
+            },
+            {
+              "binder": "explicit",
+              "name": "size",
+              "type": "Filter.Tendsto k Filter.atTop Filter.atTop"
+            },
+            {
+              "binder": "explicit",
+              "name": "sparse",
+              "type": "Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) Filter.atTop (nhds 0)"
+            }
+          ],
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.mk",
+          "type": "∀ {n k : ℕ → ℕ},\n  (∀ (j : ℕ), 1 ≤ k j) →\n    (∀ (j : ℕ), k j ≤ n j) →\n      Filter.Tendsto k Filter.atTop Filter.atTop →\n        Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j))\n            Filter.atTop (nhds 0) →\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "one_le",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.one_le",
+          "type": "∀ (j : ℕ), 1 ≤ k j"
+        },
+        {
+          "binder": "explicit",
+          "name": "le",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.le",
+          "type": "∀ (j : ℕ), k j ≤ n j"
+        },
+        {
+          "binder": "explicit",
+          "name": "size",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.size",
+          "type": "Filter.Tendsto k Filter.atTop Filter.atTop"
+        },
+        {
+          "binder": "explicit",
+          "name": "sparse",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.sparse",
+          "type": "Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) Filter.atTop (nhds 0)"
+        }
+      ],
+      "kind": "structure",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling",
+      "type": "(ℕ → ℕ) → (ℕ → ℕ) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight",
+      "type": "{n : ℕ → ℕ} → (ℕ → ℕ) → ((j : ℕ) → Finset (Fin (n j)) → ℝ) → Prop",
+      "value": "fun {n : ℕ → ℕ} (k : ℕ → ℕ) (W : (j : ℕ) → Finset (Fin (n j)) → ℝ) =>\n  Filter.Tendsto\n    (fun (R : ℝ) =>\n      Filter.limsup\n        (fun (j : ℕ) =>\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb (k j) {S : Finset (Fin (n j)) | R < W j S})\n        Filter.atTop)\n    Filter.atTop (nhds 0)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "two_le",
+              "type": "2 ≤ m"
+            },
+            {
+              "binder": "explicit",
+              "name": "nonneg",
+              "type": "∀ i ∈ Finset.Icc 2 (m + 1), 0 ≤ w i"
+            },
+            {
+              "binder": "explicit",
+              "name": "pos",
+              "type": "0 < w (m + 1)"
+            }
+          ],
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight.mk",
+          "type": "∀ {m : ℕ} {w : ℕ → ℝ},\n  2 ≤ m →\n    (∀ i ∈ Finset.Icc 2 (m + 1), 0 ≤ w i) →\n      0 < w (m + 1) → SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "two_le",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight.two_le",
+          "type": "2 ≤ m"
+        },
+        {
+          "binder": "explicit",
+          "name": "nonneg",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight.nonneg",
+          "type": "∀ i ∈ Finset.Icc 2 (m + 1), 0 ≤ w i"
+        },
+        {
+          "binder": "explicit",
+          "name": "pos",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight.pos",
+          "type": "0 < w (m + 1)"
+        }
+      ],
+      "kind": "structure",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight",
+      "type": "ℕ → (ℕ → ℝ) → Prop"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "prob",
+              "type": "MeasureTheory.IsProbabilityMeasure ν"
+            },
+            {
+              "binder": "explicit",
+              "name": "sq",
+              "type": "∀ (i : Fin d), MeasureTheory.MemLp (fun (x : Fin d → ℝ) => x i) 2 ν"
+            },
+            {
+              "binder": "explicit",
+              "name": "mean",
+              "type": "∀ (i : Fin d), ∫ (x : Fin d → ℝ), x i ∂ν = 0"
+            },
+            {
+              "binder": "explicit",
+              "name": "cov",
+              "type": "∀ (i l : Fin d), ∫ (x : Fin d → ℝ), x i * x l ∂ν = if i = l then 1 else 0"
+            }
+          ],
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.mk",
+          "type": "∀ {d : ℕ} {ν : MeasureTheory.Measure (Fin d → ℝ)},\n  MeasureTheory.IsProbabilityMeasure ν →\n    (∀ (i : Fin d), MeasureTheory.MemLp (fun (x : Fin d → ℝ) => x i) 2 ν) →\n      (∀ (i : Fin d), ∫ (x : Fin d → ℝ), x i ∂ν = 0) →\n        (∀ (i l : Fin d), ∫ (x : Fin d → ℝ), x i * x l ∂ν = if i = l then 1 else 0) →\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite ν"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "prob",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.prob",
+          "type": "MeasureTheory.IsProbabilityMeasure ν"
+        },
+        {
+          "binder": "explicit",
+          "name": "sq",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.sq",
+          "type": "∀ (i : Fin d), MeasureTheory.MemLp (fun (x : Fin d → ℝ) => x i) 2 ν"
+        },
+        {
+          "binder": "explicit",
+          "name": "mean",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.mean",
+          "type": "∀ (i : Fin d), ∫ (x : Fin d → ℝ), x i ∂ν = 0"
+        },
+        {
+          "binder": "explicit",
+          "name": "cov",
+          "projection": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.cov",
+          "type": "∀ (i l : Fin d), ∫ (x : Fin d → ℝ), x i * x l ∂ν = if i = l then 1 else 0"
+        }
+      ],
+      "kind": "structure",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite",
+      "type": "{d : ℕ} → MeasureTheory.Measure (Fin d → ℝ) → Prop"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition",
+      "type": "(n : ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → ℝ → Prop",
+      "value": "fun (n : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) =>\n  Filter.Tendsto\n    (fun (j : ℕ) =>\n      (∑ i : Fin (n j), |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s|) / ↑(n j))\n    Filter.atTop (nhds 0)",
+      "value_typed": "fun (n : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) =>\n  Filter.Tendsto\n    (fun (j : ℕ) =>\n      (∑ i : Fin (n j), |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s|) / (↑(n j) : ℝ))\n    Filter.atTop (nhds 0)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded",
+      "type": "(n : ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → Prop",
+      "value": "fun (n : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) =>\n  ∃ (K : ℝ), ∀ (j : ℕ) (i : Fin (n j)), SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i ≤ K"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps",
+      "type": "(n : ℕ → ℕ) → (ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → ℝ → Prop",
+      "value": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (p : ℝ) =>\n  Filter.Tendsto\n    (fun (t : ℝ) =>\n      Filter.limsup\n        (fun (j : ℕ) =>\n          ENNReal.ofReal (SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent (k j) (A j) p t))\n        Filter.atTop)\n    (nhdsWithin 0 (Set.Ioi 0)) (nhds 0)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+      "type": "(n : ℕ → ℕ) → (ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → Prop",
+      "value": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) =>\n  ∀ (ε : ℝ),\n    0 < ε →\n      Filter.Tendsto\n        (fun (j : ℕ) =>\n          (SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum (A j) fun (x : ℝ) =>\n              if ε / √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) < |x| then x ^ 2 else 0) /\n            ↑(n j))\n        Filter.atTop (nhds 0)",
+      "value_typed": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) =>\n  ∀ (ε : ℝ),\n    0 < ε →\n      Filter.Tendsto\n        (fun (j : ℕ) =>\n          (SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum (A j) fun (x : ℝ) =>\n              if ε / √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) < |x| then x ^ 2 else 0) /\n            (↑(n j) : ℝ))\n        Filter.atTop (nhds 0)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit",
+      "type": "(n : ℕ → ℕ) → (ℕ → ℕ) → ((j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) → ℝ → Prop",
+      "value": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) =>\n  ∀ (f : BoundedContinuousFunction ℝ ℝ),\n    SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k\n      (fun (j : ℕ) (S : Finset (Fin (n j))) =>\n        ∫ (x : ℝ), f x ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical (k j) (A j) S)\n      (∫ (x : ℝ), f x ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s)",
+      "value_typed": "fun (n k : ℕ → ℕ) (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ) =>\n  ∀ (f : BoundedContinuousFunction ℝ ℝ),\n    SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k\n      (fun (j : ℕ) (S : Finset (Fin (n j))) =>\n        ∫ (x : ℝ), (f : ℝ → ℝ) x ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical (k j) (A j) S)\n      (∫ (x : ℝ), (f : ℝ → ℝ) x ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (s p : ℝ) => ∫ (x : ℝ), |x| ^ p ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ENNReal"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ENNReal"
+          ],
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical.eq_1",
+          "statement": "∀ {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (S : Finset (Fin n)), SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical k A S = (↑k : ENNReal)⁻¹ • (Multiset.map MeasureTheory.Measure.dirac (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix k A S).charpoly.roots).sum"
+        }
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → Finset (Fin n) → MeasureTheory.Measure ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (S : Finset (Fin n)) =>\n  (↑k)⁻¹ •\n    (Multiset.map MeasureTheory.Measure.dirac\n        (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix k A S).charpoly.roots).sum",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (S : Finset (Fin n)) =>\n  (↑k : ENNReal)⁻¹ •\n    (Multiset.map MeasureTheory.Measure.dirac\n        (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix k A S).charpoly.roots).sum"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → ℝ → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 / ↑k *\n    ∑ i : Fin n, ∑ l : Fin n, |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 / (↑k : ℝ) *\n    ∑ i : Fin n, ∑ l : Fin n, |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError",
+      "type": "{n d : ℕ} → Matrix (Fin n) (Fin d) ℝ → MeasureTheory.Measure (Fin d → ℝ) → Finset (Fin n) → (ℕ → ℝ) → ℕ → ℝ",
+      "value": "fun {n d : ℕ} (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (S : Finset (Fin n)) (θ : ℕ → ℝ)\n    (i : ℕ) =>\n  ∫ (x : Fin d → ℝ),\n    ∑ l : Fin d, (SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x i l - x l) ^ 2 ∂ν"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frac",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (k n : ℕ) => ↑k / ↑n",
+      "value_typed": "fun (k n : ℕ) => (↑k : ℝ) / (↑n : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray",
+      "type": "{n d : ℕ} → Matrix (Fin n) (Fin d) ℝ → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n d : ℕ} (E : Matrix (Fin n) (Fin d) ℝ) => E * E.transpose - (↑d / ↑n) • 1",
+      "value_typed": "fun {n d : ℕ} (E : Matrix (Fin n) (Fin d) ℝ) => E * E.transpose - ((↑d : ℝ) / (↑n : ℝ)) • 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → ℝ → ℝ → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p t : ℝ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 *\n    ∑ i : Fin n,\n      ∑ l : Fin n,\n        if i < l then\n          1 - Real.exp (-2 * t * |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p / ↑k)\n        else 0",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p t : ℝ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 *\n    ∑ i : Fin n,\n      ∑ l : Fin n,\n        if i < l then\n          1 - Real.exp (-2 * t * |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p / (↑k : ℝ))\n        else 0"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "type": "ℝ → ℕ → (ℕ → ℝ) → (ℕ → ℝ) → ℝ",
+      "value": "fun (α : ℝ) (m : ℕ) (w t : ℕ → ℝ) =>\n  ∑ i ∈ Finset.Icc 1 m,\n    w (i + 1) * α ^ 2 / (1 - α) ^ (2 * i) *\n      ∫ (y : ℝ),\n        SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct t i y ^\n          2 ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle (α * (1 - α))"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum",
+      "type": "ℝ → ℕ → (ℕ → ℝ) → ℝ",
+      "value": "fun (α : ℝ) (m : ℕ) (w : ℕ → ℝ) => ⨅ (t : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w t"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.mask",
+      "type": "{n : ℕ} → Finset (Fin n) → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (S : Finset (Fin n)) => Matrix.diagonal fun (i : Fin n) => if i ∈ S then 0 else 1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss",
+      "type": "{n d : ℕ} → ℕ → Matrix (Fin n) (Fin d) ℝ → ℝ → ℕ → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (α : ℝ) (m : ℕ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 / ↑k *\n    ∑ u : Fin n,\n      ∑ v : Fin n, if u = v then 0 else SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v",
+      "value_typed": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (α : ℝ) (m : ℕ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 / (↑k : ℝ) *\n    ∑ u : Fin n,\n      ∑ v : Fin n, if u = v then 0 else SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss",
+      "type": "{n d : ℕ} → ℕ → Matrix (Fin n) (Fin d) ℝ → ℝ → ℕ → Fin n → Fin n → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (α : ℝ) (m : ℕ) (u v : Fin n) =>\n  |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k\n          (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray E) u v| ^\n      (2 * m) *\n    (α ^ 2 + |(E * E.transpose) u v| ^ 2)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery.eq_1",
+          "statement": "∀ {n d : ℕ} (E : Matrix (Fin n) (Fin d) ℝ) (S : Finset (Fin n)) (θ : ℕ → ℝ) (x : Fin d → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x 0 = 0"
+        },
+        {
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery.eq_2",
+          "statement": "∀ {n d : ℕ} (E : Matrix (Fin n) (Fin d) ℝ) (S : Finset (Fin n)) (θ : ℕ → ℝ) (x : Fin d → ℝ) (i : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x i.succ = SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x i + θ i • E.transpose.mulVec ((SemicircleCriterionSparseRandomPrincipalSubmatrices.mask S).mulVec ((SemicircleCriterionSparseRandomPrincipalSubmatrices.mask S).mulVec (E.mulVec x) - E.mulVec (SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x i)))"
+        }
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery",
+      "type": "{n d : ℕ} → Matrix (Fin n) (Fin d) ℝ → Finset (Fin n) → (ℕ → ℝ) → (Fin d → ℝ) → ℕ → Fin d → ℝ",
+      "value": "fun {n d : ℕ} (E : Matrix (Fin n) (Fin d) ℝ) (S : Finset (Fin n)) (θ : ℕ → ℝ) (x : Fin d → ℝ) (x_1 : ℕ) =>\n  Nat.brecOn (motive := fun (x : ℕ) => Fin d → ℝ) x_1\n    (SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery._f E S θ x)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct",
+      "type": "(ℕ → ℝ) → ℕ → ℝ → ℝ",
+      "value": "fun (t : ℕ → ℝ) (i : ℕ) (y : ℝ) => ∏ b ∈ Finset.Icc 1 i, (y - t b)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy",
+      "type": "{n : ℕ} → Matrix (Fin n) (Fin n) ℝ → Fin n → ℝ",
+      "value": "fun {n : ℕ} (A : Matrix (Fin n) (Fin n) ℝ) (i : Fin n) => ∑ l : Fin n, A i l ^ 2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → ℝ → Finset (Fin n) → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) (S : Finset (Fin n)) =>\n  (∑ i ∈ S, ∑ l ∈ S, |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p) / ↑k",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) (S : Finset (Fin n)) =>\n  (∑ i ∈ S, ∑ l ∈ S, |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p) / (↑k : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss",
+      "type": "{n d : ℕ} →\n  ℕ → Matrix (Fin n) (Fin d) ℝ → MeasureTheory.Measure (Fin d → ℝ) → ℕ → (ℕ → ℝ) → Finset (Fin n) → (ℕ → ℝ) → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (m : ℕ) (w : ℕ → ℝ)\n    (S : Finset (Fin n)) (θ : ℕ → ℝ) =>\n  ∑ i ∈ Finset.Icc 2 (m + 1),\n    w i * SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ (1 - ↑i) *\n      (SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i / ↑k)",
+      "value_typed": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (m : ℕ) (w : ℕ → ℝ)\n    (S : Finset (Fin n)) (θ : ℕ → ℝ) =>\n  ∑ i ∈ Finset.Icc 2 (m + 1),\n    w i * SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ (1 - (↑i : ℤ)) *\n      (SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i / (↑k : ℝ))"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → (S : Finset (Fin n)) → Matrix ↥S ↥S ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (S : Finset (Fin n)) =>\n  (SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A).submatrix Subtype.val Subtype.val"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean",
+      "type": "{n : ℕ} → ℕ → (Finset (Fin n) → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (f : Finset (Fin n) → ℝ) => (∑ S ∈ Finset.powersetCard k Finset.univ, f S) / ↑(n.choose k)",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (f : Finset (Fin n) → ℝ) => (∑ S ∈ Finset.powersetCard k Finset.univ, f S) / (↑(n.choose k) : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → ℝ → Finset (Fin n) → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) (S : Finset (Fin n)) =>\n  ∫ (x : ℝ), |x| ^ p ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical k A S"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum",
+      "type": "{n d : ℕ} → ℕ → Matrix (Fin n) (Fin d) ℝ → MeasureTheory.Measure (Fin d → ℝ) → ℕ → (ℕ → ℝ) → Finset (Fin n) → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (m : ℕ) (w : ℕ → ℝ)\n    (S : Finset (Fin n)) =>\n  ⨅ (θ : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss k E ν m w S θ"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss",
+      "type": "{n d : ℕ} → ℕ → Matrix (Fin n) (Fin d) ℝ → ℝ → ℕ → Finset (Fin n) → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (α : ℝ) (m : ℕ) (S : Finset (Fin n)) =>\n  (∑ u ∈ S, ∑ v ∈ S, if u = v then 0 else SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v) / ↑k",
+      "value_typed": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (α : ℝ) (m : ℕ) (S : Finset (Fin n)) =>\n  (∑ u ∈ S, ∑ v ∈ S, if u = v then 0 else SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v) /\n    (↑k : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb",
+      "type": "{n : ℕ} → ℕ → Set (Finset (Fin n)) → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (B : Set (Finset (Fin n))) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean k (B.indicator 1)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) =>\n  (√(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n))⁻¹ • A"
+    },
+    {
+      "equations": [
+        {
+          "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle.eq_1",
+          "statement": "∀ (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s = MeasureTheory.volume.withDensity fun (x : ℝ) => ENNReal.ofReal (√(4 * s - x ^ 2) / (2 * Real.pi * s))"
+        }
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "type": "ℝ → MeasureTheory.Measure ℝ",
+      "value": "fun (s : ℝ) => MeasureTheory.volume.withDensity fun (x : ℝ) => ENNReal.ofReal (√(4 * s - x ^ 2) / (2 * Real.pi * s))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss",
+      "type": "{n d : ℕ} → ℕ → Matrix (Fin n) (Fin d) ℝ → MeasureTheory.Measure (Fin d → ℝ) → ℕ → (ℕ → ℝ) → (ℕ → ℝ) → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (m : ℕ) (w θ : ℕ → ℝ) =>\n  ∑ i ∈ Finset.Icc 2 (m + 1),\n    w i * SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ (1 - ↑i) *\n      ((SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean k fun (S : Finset (Fin n)) =>\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i) /\n        ↑k)",
+      "value_typed": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (m : ℕ) (w θ : ℕ → ℝ) =>\n  ∑ i ∈ Finset.Icc 2 (m + 1),\n    w i * SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ (1 - (↑i : ℤ)) *\n      ((SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean k fun (S : Finset (Fin n)) =>\n          SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i) /\n        (↑k : ℝ))"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum",
+      "type": "{n d : ℕ} → ℕ → Matrix (Fin n) (Fin d) ℝ → MeasureTheory.Measure (Fin d → ℝ) → ℕ → (ℕ → ℝ) → ℝ",
+      "value": "fun {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ) (ν : MeasureTheory.Measure (Fin d → ℝ)) (m : ℕ) (w : ℕ → ℝ) =>\n  ⨅ (θ : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss k E ν m w θ"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → Matrix (Fin n) (Fin n) ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) =>\n  √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n) • A"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → ℝ → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) =>\n  (SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum\n      (SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk k A) fun (x : ℝ) => |x| ^ p) /\n    ↑k",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) =>\n  (SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum\n      (SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk k A) fun (x : ℝ) => |x| ^ p) /\n    (↑k : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum",
+      "type": "{ι : Type} → [Fintype ι] → [DecidableEq ι] → Matrix ι ι ℝ → (ℝ → ℝ) → ℝ",
+      "value": "fun {ι : Type} [Fintype ι] [DecidableEq ι] (T : Matrix ι ι ℝ) (f : ℝ → ℝ) => (Multiset.map f T.charpoly.roots).sum"
+    },
+    {
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor",
+      "type": "ℝ → ℕ → (ℕ → ℝ) → ℝ",
+      "value": "fun (α : ℝ) (m : ℕ) (w : ℕ → ℝ) => w (m + 1) / (1 - α) ^ (2 * m)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass",
+      "type": "{n : ℕ} → ℕ → Matrix (Fin n) (Fin n) ℝ → ℝ → ℝ",
+      "value": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 *\n    ∑ i : Fin n,\n      ∑ l : Fin n,\n        if i < l then min 1 (|SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p / ↑k) else 0",
+      "value_typed": "fun {n : ℕ} (k : ℕ) (A : Matrix (Fin n) (Fin n) ℝ) (p : ℝ) =>\n  SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 *\n    ∑ i : Fin n,\n      ∑ l : Fin n,\n        if i < l then min 1 (|SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p / (↑k : ℝ)) else 0"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.mk",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.rec",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.mk",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.rec",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at ENNReal"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frac",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+      "details": [
+        "Inv.inv",
+        "Inv.inv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum",
+      "details": [
+        "iInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained",
+      "statement": "∀ α ∈ Set.Ioo 0 1, ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w)",
+      "statement_sha256": "7bdc146c52a150175378a9330494173a18c5bfa894827541ed68e466dfcf8c45"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+      "statement": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → ∀ (p : ℝ), 2 < p → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p)) Filter.atTop (nhds (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p)) ↔ Filter.Tendsto (fun (j : ℕ) => (∑ i : Fin (n j), |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s| ^ (p / 2)) / ↑(n j)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0))",
+      "statement_sha256": "82fddcabb01cc33e3956227e678c408502870930d0e0ce64e8ff5e98cd85d942",
+      "statement_typed": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → ∀ (p : ℝ), 2 < p → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p)) Filter.atTop (nhds (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p)) ↔ Filter.Tendsto (fun (j : ℕ) => (∑ i : Fin (n j), |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s| ^ (p / 2)) / (↑(n j) : ℝ)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0))"
+    },
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+      "statement": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A → ∀ (p : ℝ), 2 < p → Filter.Tendsto (fun (j : ℕ) => (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) fun (S : Finset (Fin (n j))) => |SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S - SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p - SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p - SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (A j) p S|) / (1 + SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p)) Filter.atTop (nhds 0)",
+      "statement_sha256": "f6fc60f5cd3f39bab0e32a75aeb9dd40d208451aaf634529679aa5ac15a795a7"
+    },
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability",
+      "statement": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A → ∀ (p : ℝ), 2 < p → (SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S) (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p) ↔ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass (k j) (A j) p) Filter.atTop (nhds 0))",
+      "statement_sha256": "e8a78981b3b66be42b73f8d6ae1593cc8c74effd57fcf288e6c0eedbd8e4db94"
+    },
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace",
+      "statement": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A → ∀ (p : ℝ), 2 < p → ∀ (t : ℝ), 0 < t → Filter.Tendsto (fun (j : ℕ) => (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) fun (S : Finset (Fin (n j))) => Real.exp (-t * (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S - SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p))) - Real.exp (-t * SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p - SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent (k j) (A j) p t)) Filter.atTop (nhds 0)",
+      "statement_sha256": "d968f61ce21d5d516992538647f6b68bcfd46d603466c6ee5a12e9c471acb8c0"
+    },
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained",
+      "statement": "∀ {n d : ℕ} (k : ℕ) (E : Matrix (Fin n) (Fin d) ℝ), E.transpose * E = 1 → ∀ (ν : MeasureTheory.Measure (Fin d → ℝ)), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite ν → ∀ (m : ℕ) (w : ℕ → ℝ), (∀ i ∈ Finset.Icc 2 (m + 1), 0 ≤ w i) → IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss k E ν m w)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum k E ν m w) ∧ ∀ (S : Finset (Fin n)), IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss k E ν m w S)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum k E ν m w S)",
+      "statement_sha256": "0e7b2730f8b64f744405d64203a0696f4f5d3befbc2701722b9adfa1e0254217"
+    },
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs",
+      "statement": "∃ (n : ℕ → ℕ) (k : ℕ → ℕ) (d : ℕ → ℕ) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E (1 / 2) ∧ (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) ∧ ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) 3 (fun (i : ℕ) => if i = 4 then 1 else 0) S) (1 / 4) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) 3 fun (i : ℕ) => if i = 4 then 1 else 0) Filter.atTop Filter.atTop",
+      "statement_sha256": "694bbb70e014c2d4dfdc596cbf244cec4a5f438af67c99b28b40ca74303ecc0c"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion",
+      "statement": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0",
+      "statement_sha256": "ef208f8fc5192aa97e0edcd474cb4fe2459a645e44d9e8cdb199a741d9d00b67",
+      "statement_typed": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ))) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight",
+      "statement": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ∨ (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ∨ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0",
+      "statement_sha256": "51f7ef68eb292a176438d25e3a9f2b2aa060c20da1e75aed64cd59978eefeeb4",
+      "statement_typed": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ∨ (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) S) ∨ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0"
+    },
+    {
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion",
+      "statement": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A)",
+      "statement_sha256": "881923c5178b1cf944fa89bb5e5eb06c6c07033d17b43a9244490f47dd23c62d"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff",
+      "statement": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m))",
+      "statement_sha256": "10aac0f6eadbbfdffc9e2c3b86348f6c338d49dddb2386cc916b6658197dcb0b",
+      "statement_typed": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion",
+      "statement": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) → Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss (k j) (E j) α m)) Filter.atTop (nhds 0)",
+      "statement_sha256": "d649b9d5d7dfe91673e31739c2146b915ed446f33b85bdfe19d3ff1589fdaa8b",
+      "statement_typed": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ))) → Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss (k j) (E j) α m)) Filter.atTop (nhds 0)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+      "statement": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → (∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A) ∧ ∀ (p : ℝ), 2 < p → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p)) Filter.atTop (nhds (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p)) ↔ Filter.Tendsto (fun (j : ℕ) => (∑ i : Fin (n j), |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s| ^ (p / 2)) / ↑(n j)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0)) ∧ (SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A → Filter.Tendsto (fun (j : ℕ) => (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) fun (S : Finset (Fin (n j))) => |SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S - SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p - SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p - SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (A j) p S|) / (1 + SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p)) Filter.atTop (nhds 0) ∧ (∀ (t : ℝ), 0 < t → Filter.Tendsto (fun (j : ℕ) => (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) fun (S : Finset (Fin (n j))) => Real.exp (-t * (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S - SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p))) - Real.exp (-t * SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p - SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent (k j) (A j) p t)) Filter.atTop (nhds 0)) ∧ (SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S) (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p) ↔ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass (k j) (A j) p) Filter.atTop (nhds 0)))) ∧ ∀ (d : ℕ → ℕ) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (∀ (j : ℕ), IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss (k j) (E j) (ν j) m w)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w) ∧ ∀ (S : Finset (Fin (n j))), IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss (k j) (E j) (ν j) m w S)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S)) ∧ IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) → Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss (k j) (E j) α m)) Filter.atTop (nhds 0) ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m)) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ∨ (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ∨ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0)",
+      "statement_sha256": "110ab4e1e1fb0bbd786672e5244b05da098d346e9efc7a6e84b58d7a72b3dd0a",
+      "statement_typed": "∀ (n k : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → (∀ (A : (j : ℕ) → Matrix (Fin (n j)) (Fin (n j)) ℝ) (s : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray n A s → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A) ∧ ∀ (p : ℝ), 2 < p → (SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit n k A s ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p)) Filter.atTop (nhds (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p)) ↔ Filter.Tendsto (fun (j : ℕ) => (∑ i : Fin (n j), |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s| ^ (p / 2)) / (↑(n j) : ℝ)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0)) ∧ (SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition n A s → SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition n k A → SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded n A → Filter.Tendsto (fun (j : ℕ) => (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) fun (S : Finset (Fin (n j))) => |SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S - SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p - SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p - SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (A j) p S|) / (1 + SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (A j) p + SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p)) Filter.atTop (nhds 0) ∧ (∀ (t : ℝ), 0 < t → Filter.Tendsto (fun (j : ℕ) => (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean (k j) fun (S : Finset (Fin (n j))) => Real.exp (-t * (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S - SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p))) - Real.exp (-t * SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p - SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent (k j) (A j) p t)) Filter.atTop (nhds 0)) ∧ (SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment (k j) (A j) p S) (SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p) ↔ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower (k j) (A j) p) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass (k j) (A j) p) Filter.atTop (nhds 0)))) ∧ ∀ (d : ℕ → ℕ) (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → (∀ (j : ℕ), IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss (k j) (E j) (ν j) m w)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w) ∧ ∀ (S : Finset (Fin (n j))), IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss (k j) (E j) (ν j) m w S)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S)) ∧ IsLeast (Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w)) (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ))) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ))) → Filter.Tendsto (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum (k j) (E j) (ν j) m w - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss (k j) (E j) α m)) Filter.atTop (nhds 0) ∧ SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) S) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ))) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ∨ (SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) S) ∨ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) → SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S - (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss (k j) (E j) α m S)) 0)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion",
+      "statement": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m) S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * ↑m))",
+      "statement_sha256": "2681e2f39ae653444b9abc78bc07dc12d9316ae385b28724a8ec9df08fdd8b2c",
+      "statement_typed": "∀ (n k d : ℕ → ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling n k → ∀ (E : (j : ℕ) → Matrix (Fin (n j)) (Fin (d j)) ℝ) (α : ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame n d E α → ∀ (ν : (j : ℕ) → MeasureTheory.Measure (Fin (d j) → ℝ)), (∀ (j : ℕ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite (ν j)) → ∀ (m : ℕ) (w : ℕ → ℝ), SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w → (SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition n k fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) → ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum (k j) (E j) (ν j) m w S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) S) ∧ ((SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight k fun (j : ℕ) (S : Finset (Fin (n j))) => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower (k j) (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)) S) ↔ SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps n k (fun (j : ℕ) => SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray (E j)) (2 * (↑m : ℝ)))"
+    }
+  ]
+}

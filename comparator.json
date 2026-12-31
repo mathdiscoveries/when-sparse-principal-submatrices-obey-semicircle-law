@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs",
+    "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

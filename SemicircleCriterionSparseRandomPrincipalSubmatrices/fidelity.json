@@ -1,0 +1,945 @@
+{
+  "schema_version": 2,
+  "discipline": "stat-ml",
+  "sources_sha256": "b1fa3498c789cff04c2517072b9b237147dca94cc4c8fc7814bac720e78a0e85",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 1166,
+    "compared_theorems": 14,
+    "supporting": 1152,
+    "note": "SemicircleCriterionSparseRandomPrincipalSubmatrices/Verify.lean runs #print axioms on 1,166 declarations: the 14 library theorems that prove the statements compared in Challenge.lean and 1,152 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. The field is_main marks 14 of the 16 claims. They name 12 different theorems, because C1 and C16 name the same theorem, and so do C2 and C14. The paper counts each theorem once, so its 12 main results are these 12 theorems. After the audit, AI systems corrected the wording of this record. Each new passage was then read by an AI system in a separate session that had not written it."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "The semicircle criterion identifies exactly when sparse principal samples have a semicircular limit and separates the effects of large entries and large eigenvalues on higher moments. [Theorem context: For one pair of sequences n, k this theorem states theorems 1 to 5 for every admissible sequence of matrices, and theorems 6 to 12 for the frames, inputs and weights of every admissible sequence under (E), with the further hypotheses of each theorem inside its part.]",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+      "lean_statement_sha256": "110ab4e1e1fb0bbd786672e5244b05da098d346e9efc7a6e84b58d7a72b3dd0a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames bundles SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion (characterizing SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit via SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, and SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition) together with the higher-moment criterion, the L1 decomposition into SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment, SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower, and SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower, the Laplace transform, the convergence-in-probability criterion, and all erased-frame results for arbitrary sampling sequences satisfying SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling. No external theorem is taken as a premise.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sparse_restrictions_and_erased_frames_nonvacuous"
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "For constant-diagonal Parseval frames, tight conditional loss allows the conditional expansion even when the shared optimum is unbounded. [Theorem context: For frames under (E), any one of the three conditions of tightness_criterion gives J_q(S) = B_m + c (1/k) Σ_{u,v∈S, u≠v} L_uv + o(1) in probability. D_{2m} may be unbounded.]",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight",
+      "lean_statement_sha256": "51f7ef68eb292a176438d25e3a9f2b2aa060c20da1e75aed64cd59978eefeeb4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight proves the conditional expansion in SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, and the three-way disjunction of tightness of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum, tightness of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower, or SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps, with no boundedness hypothesis on SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum or SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower. Existence of unbounded shared optimum is separately proved by SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_expansion_of_tight_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "Weak convergence $\\mu\\Rightarrow\\sigma_s$ in probability, tested against bounded continuous functions, is equivalent to (R), (E), (F).",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion",
+      "lean_statement_sha256": "881923c5178b1cf944fa89bb5e5eb06c6c07033d17b43a9244490f47dd23c62d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion proves the exact equivalence between SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit (testing against all bounded continuous real functions) and the conjunction of SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, and SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.semicircle_criterion_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "For each fixed real p > 2, the weak limit μ ⇒ σ_s in probability together with E M_p → b_p is equivalent to (1/n) Σ_i |r_i − s|^(p/2) → 0 and D_p + H_p → 0.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+      "lean_statement_sha256": "82fddcabb01cc33e3956227e678c408502870930d0e0ce64e8ff5e98cd85d942",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion proves for every real p > 2 under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray (with no row bound assumed) that SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit together with convergence of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment to SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment is equivalent to L^(p/2) convergence of SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy to s and vanishing of SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower plus SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_criterion_nonvacuous"
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "For each fixed real p > 2, under (R), (E), (F) and uniformly bounded row energies, E|M_p − b_p − H_p − Z_p(S)| = o(1 + D_p + H_p). D_p and H_p may be unbounded.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+      "lean_statement_sha256": "f6fc60f5cd3f39bab0e32a75aeb9dd40d208451aaf634529679aa5ac15a795a7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition proves for every real p > 2 under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray, SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition, and SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded that the ratio of the sample mean of |sampleMoment - bulkMoment - spectralPower - sampleEntryPower| to 1 + entryPower + spectralPower tends to 0, without assuming boundedness of SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower or SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_decomposition_nonvacuous"
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "Under the same hypotheses, for each fixed real t > 0, E exp(−t(M_p − b_p)) = exp(−t H_p − q² Σ_{i<j} (1 − exp(−2t|C_ij|^p/k))) + o(1). D_p and H_p may be unbounded.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace",
+      "lean_statement_sha256": "d968f61ce21d5d516992538647f6b68bcfd46d603466c6ee5a12e9c471acb8c0",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace proves for every real p > 2 and every real t > 0 under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray, SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition, and SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded (with no boundedness assumption on SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower or SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower) that the difference between SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean of exp(-t * (sampleMoment - bulkMoment)) and exp(-t * spectralPower - jumpExponent) tends to 0.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_laplace_nonvacuous"
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "Under the same hypotheses, M_p → b_p in probability if and only if H_p → 0 and q² Σ_{i<j} min(1, |C_ij|^p/k) → 0.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability",
+      "lean_statement_sha256": "e8a78981b3b66be42b73f8d6ae1593cc8c74effd57fcf288e6c0eedbd8e4db94",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability proves for every real p > 2 under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray, SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition, and SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded that SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment to SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment is equivalent to SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower tending to 0 and SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass tending to 0.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_in_probability_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "For frames under (E), J_q stays bounded if and only if D_{2m} stays bounded.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff",
+      "lean_statement_sha256": "10aac0f6eadbbfdffc9e2c3b86348f6c338d49dddb2386cc916b6658197dcb0b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff proves under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight, and SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition on SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray that SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq holds for SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum if and only if it holds for SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower at exponent 2 * m.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_bounded_iff_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "is_main": true,
+      "informal_statement": "For frames under (E) with bounded D_{2m}, J_q = B_m + c (q²/k) Σ_{u≠v} L_uv + o(1).",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion",
+      "lean_statement_sha256": "d649b9d5d7dfe91673e31739c2146b915ed446f33b85bdfe19d3ff1589fdaa8b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion proves under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight, SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition, and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq of SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower at exponent 2 * m that SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum minus (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor * SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss) tends to 0.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_expansion_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "is_main": true,
+      "informal_statement": "$J_q(S)=B_m+c\\,\\frac1k\\sum_{u,v\\in S,\\,u\\ne v}L_{uv}+o_{\\mathbb P}(1)$",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion",
+      "lean_statement_sha256": "ef208f8fc5192aa97e0edcd474cb4fe2459a645e44d9e8cdb199a741d9d00b67",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion proves under the same erasure-model hypotheses as SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion (including SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq of SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower at 2 * m) that SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum minus (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss) satisfies SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb to 0.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_expansion_nonvacuous"
+    },
+    {
+      "id": "C11",
+      "is_main": false,
+      "informal_statement": "For each finite size both infima are attained, with any minimizer allowed in case of ties.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained",
+      "lean_statement_sha256": "0e7b2730f8b64f744405d64203a0696f4f5d3befbc2701722b9adfa1e0254217",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained proves that SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum is IsLeast of the range of SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss and, for every subset S, SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum is IsLeast of the range of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss, under Eᵀ * E = 1, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, and nonnegative weights on {2, ..., m + 1} (covering all finite sizes n, d, k including k = 1 and k > d).",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.optima_attained_nonvacuous"
+    },
+    {
+      "id": "C12",
+      "is_main": false,
+      "informal_statement": "$B_m=\\min_{t\\in\\mathbb R^m}\\sum_{i=1}^m w_{i+1}\\alpha^2(1-\\alpha)^{-2i}\\int Q_i^2\\,d\\sigma_s$",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained",
+      "lean_statement_sha256": "7bdc146c52a150175378a9330494173a18c5bfa894827541ed68e466dfcf8c45",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained proves for α ∈ Set.Ioo 0 1 and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w that SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w is IsLeast of Set.range (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w), establishing that the infimum defining B_m is attained as a minimum.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.limitOptimum_attained_nonvacuous"
+    },
+    {
+      "id": "C13",
+      "is_main": true,
+      "informal_statement": "In the erasure model under (E), with $p=2m$, the following three conditions are equivalent.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion",
+      "lean_statement_sha256": "2681e2f39ae653444b9abc78bc07dc12d9316ae385b28724a8ec9df08fdd8b2c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion proves under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight, and SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition the two biconditionals establishing mutual equivalence of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight for SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight for SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower at 2 * m, and SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps at 2 * m.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.tightness_criterion_nonvacuous"
+    },
+    {
+      "id": "C14",
+      "is_main": true,
+      "informal_statement": "Under any of them the conditional expansion in (5) holds, even if $D_p$ is unbounded. [Theorem context: For frames under (E), any one of the three conditions of tightness_criterion gives J_q(S) = B_m + c (1/k) Σ_{u,v∈S, u≠v} L_uv + o(1) in probability. D_{2m} may be unbounded.]",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight",
+      "lean_statement_sha256": "51f7ef68eb292a176438d25e3a9f2b2aa060c20da1e75aed64cd59978eefeeb4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight takes the three-way disjunction of the tightness conditions from SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion with no boundedness assumption on SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower and proves SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb of SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum minus (SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum + SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor * SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss) to 0.",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_expansion_of_tight_nonvacuous"
+    },
+    {
+      "id": "C15",
+      "is_main": true,
+      "informal_statement": "There are frames with α = 1/2 under (E) for which, with m = 3, w_2 = w_3 = 0 and w_4 = 1, J_q(S) → 1/4 in probability while J_q → ∞. The same frames serve every choice of white input laws.",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs",
+      "lean_statement_sha256": "694bbb70e014c2d4dfdc596cbf244cec4a5f438af67c99b28b40ca74303ecc0c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs existentially constructs sequences n, k, d and frames E satisfying SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame with α = 1/2, and SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition such that for every sequence of input laws satisfying SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, with m = 3 and w i = if i = 4 then 1 else 0, SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum satisfies SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb to 1/4 while SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum tends to atTop. As an existential statement with no outer universal binders, witness_coverage is inapplicable."
+    },
+    {
+      "id": "C16",
+      "is_main": true,
+      "informal_statement": "Take integers $n\\to\\infty$ and $1\\le k=k_n\\le n$ with $k\\to\\infty$ and $q=k/n\\to0$. [Theorem context: For one pair of sequences n, k this theorem states theorems 1 to 5 for every admissible sequence of matrices, and theorems 6 to 12 for the frames, inputs and weights of every admissible sequence under (E), with the further hypotheses of each theorem inside its part.]",
+      "lean_theorem": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+      "lean_statement_sha256": "110ab4e1e1fb0bbd786672e5244b05da098d346e9efc7a6e84b58d7a72b3dd0a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames proves for any sampling sequences satisfying SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling the conjunction of all general matrix assertions (Theorem 1) and all general erased-frame assertions (Theorem 2 and Proposition 3, including finite-size attainment along the frame sequence and attainment of SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum).",
+      "nonvacuous_witness": "SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sparse_restrictions_and_erased_frames_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: the subtraction W j S - c in SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb is in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+      "kind": "division_operator",
+      "justification": "Real division by (n j : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have 1 ≤ k j ≤ n j so n j > 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied to SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j), which is strictly positive under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling since 1 ≤ k j ≤ n j."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray",
+      "kind": "division_operator",
+      "justification": "Real division by (n j : ℝ) in the trace field of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray; every theorem taking SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray also takes SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, giving n j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.mk",
+      "kind": "division_operator",
+      "justification": "Constructor of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray; the division (A j * A j).trace / (n j : ℝ) is real division with n j ≥ 1 under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray.rec",
+      "kind": "division_operator",
+      "justification": "Recursor of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray; inherits only the real division (A j * A j).trace / (n j : ℝ) from the trace field."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame",
+      "kind": "division_operator",
+      "justification": "Real division (d j : ℝ) / (n j : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame; the structure fields one_le and lt guarantee 1 ≤ d j < n j, so n j ≥ 2 > 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.mk",
+      "kind": "division_operator",
+      "justification": "Constructor of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame; real division (d j : ℝ) / (n j : ℝ) has denominator n j > d j ≥ 1 from one_le and lt."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.rec",
+      "kind": "division_operator",
+      "justification": "Recursor of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame; inherits only the real division (d j : ℝ) / (n j : ℝ) with denominator n j ≥ 2."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.mk",
+      "kind": "junk_value_api",
+      "justification": "Constructor of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite; MeasureTheory.integral is applied to x i and x i * x l under a probability measure where the sq field guarantees MemLp (fun x => x i) 2 ν, so every integrand is genuinely integrable."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite.rec",
+      "kind": "junk_value_api",
+      "justification": "Recursor of SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite; inherits only the integrable Bochner integrals of x i and x i * x l guaranteed by the prob and sq fields."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition",
+      "kind": "division_operator",
+      "justification": "Real division by (n j : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have n j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: rowEnergy (A j) i - s in SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+      "kind": "division_operator",
+      "justification": "Real division by √(frac (k j) (n j)) and by (n j : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling both n j ≥ 1 and frac (k j) (n j) > 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied to SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j), which is strictly positive under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit",
+      "kind": "junk_value_api",
+      "justification": "MeasureTheory.integral in SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit integrates a BoundedContinuousFunction ℝ ℝ against finite measures: SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical (finite Dirac sum) and SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s (probability measure for s > 0 by SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.semicircle_moments), so all integrals are genuinely integrable."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment",
+      "kind": "junk_value_api",
+      "justification": "MeasureTheory.integral in SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment integrates the continuous function |x|^p against SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s, which for s > 0 is compactly supported on [-2√s, 2√s] and finite, so the integrand is integrable."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical",
+      "kind": "division_operator",
+      "justification": "ENNReal inversion (k : ENNReal)⁻¹ in SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1 so (k j : ENNReal) is nonzero and finite."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError",
+      "kind": "junk_value_api",
+      "justification": "MeasureTheory.integral in SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError integrates a quadratic polynomial in x against ν; SemicircleCriterionSparseRandomPrincipalSubmatrices.integrable_exit proves genuine integrability whenever SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite ν holds."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: recovery E S θ x i l - x l in SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frac",
+      "kind": "division_operator",
+      "justification": "Real division (k : ℝ) / (n : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.frac; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have 1 ≤ k j ≤ n j so n j ≥ 1, and in SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained degenerate n = 0 yields 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray",
+      "kind": "division_operator",
+      "justification": "Real division (d : ℝ) / (n : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame we have 1 ≤ d j < n j so n j ≥ 2."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: E * Eᵀ - ((d : ℝ) / n) • 1 in SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray is subtraction in Matrix (Fin n) (Fin n) ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) inside Real.exp in SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 1 - Real.exp (...) in SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "kind": "division_operator",
+      "justification": "Real division by (1 - α) ^ (2 * i) in SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss; under α ∈ Set.Ioo 0 1 (from SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame or SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained) we have 1 - α > 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "kind": "junk_value_api",
+      "justification": "MeasureTheory.integral in SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss integrates the polynomial SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct t i y ^ 2 against SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle (α * (1 - α)), which is compactly supported and finite for α ∈ Set.Ioo 0 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 1 - α in SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum",
+      "kind": "junk_value_api",
+      "justification": "iInf over t : ℕ → ℝ in SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum; under α ∈ Set.Ioo 0 1 and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight, SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained proves the infimum is genuinely attained as IsLeast of the range."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+      "kind": "division_operator",
+      "justification": "Real division by 2 and by (n j : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have n j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: rowEnergy (A j) i - s in SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+      "kind": "division_operator",
+      "justification": "Real division by 1 + entryPower (k j) (A j) p + spectralPower (k j) (A j) p in SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition; both power terms are nonnegative so the denominator is at least 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: the subtractions inside |sampleMoment - bulkMoment - spectralPower - sampleEntryPower| in SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition are in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: all subtractions in SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace are in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs",
+      "kind": "division_operator",
+      "justification": "Real divisions 1 / 2 and 1 / 4 in SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs have nonzero constant denominators 2 and 4."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: mask S *ᵥ (E *ᵥ x) - E *ᵥ recovery E S θ x i in SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery is vector subtraction in Fin n → ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: y - t b in SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1, and in SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained degenerate k = 0 yields constant 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 1 - (i : ℤ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss is subtraction in ℤ (negative integer exponent), not truncating ℕ subtraction."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean",
+      "kind": "division_operator",
+      "justification": "Real division by (n.choose k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean; whenever k ≤ n (guaranteed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling) we have n.choose k ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment",
+      "kind": "junk_value_api",
+      "justification": "MeasureTheory.integral in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment integrates |x|^p against the finite weighted Dirac sum SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical k A S, which is always integrable for finite k ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum",
+      "kind": "junk_value_api",
+      "justification": "iInf over θ : ℕ → ℝ in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum; SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained proves it is genuinely attained as IsLeast of the range under Eᵀ * E = 1, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, and nonnegative weights."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: sampleOptimum - (limitOptimum + topFactor * samplePairLoss) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: sampleOptimum - (limitOptimum + topFactor * samplePairLoss) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+      "kind": "division_operator",
+      "justification": "Real inversion (√(frac k n))⁻¹ in SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have 1 ≤ k j ≤ n j so √(frac (k j) (n j)) > 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied to SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n, which is strictly positive under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "kind": "division_operator",
+      "justification": "Real division by 2 * Real.pi * s in SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle; for s > 0 (from SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray or α * (1 - α) with α ∈ Set.Ioo 0 1) the denominator is strictly positive."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt (4 * s - x ^ 2) in SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle intentionally uses Lean's Real.sqrt returning 0 on nonpositive arguments to encode √((4s - x²)₊), verified by SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.semicircle_moments."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 4 * s - x ^ 2 in SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1, and in SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained degenerate k = 0 yields constant 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 1 - (i : ℤ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss is subtraction in ℤ (negative integer exponent), not truncating ℕ subtraction."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum",
+      "kind": "junk_value_api",
+      "justification": "iInf over θ : ℕ → ℝ in SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum; SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained proves it is genuinely attained as IsLeast of the range under Eᵀ * E = 1, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, and nonnegative weights."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: sharedOptimum - (limitOptimum + topFactor * meanPairLoss) in SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt is applied to SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n, which is strictly positive under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+      "kind": "division_operator",
+      "justification": "Real divisions by 2, (n j : ℝ), and 1 + entryPower + spectralPower in SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames all have strictly positive denominators under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and nonnegativity of powers."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: all subtractions in SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames are in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor",
+      "kind": "division_operator",
+      "justification": "Real division by (1 - α) ^ (2 * m) in SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame we have α ∈ Set.Ioo 0 1 so 1 - α > 0."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: 1 - α in SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor is subtraction in ℝ, not ℕ."
+    },
+    {
+      "declaration": "SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass",
+      "kind": "division_operator",
+      "justification": "Real division by (k : ℝ) in SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass; under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling we have k j ≥ 1."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SpectralCondition",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that for every ε > 0, SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum (A j) (fun x => if ε / √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) < |x| then x ^ 2 else 0) / (n j : ℝ) tends to 0 as j → ∞. The definition assumes no bounds on n j or k j (so Lean evaluates x / 0 = 0 and √0 = 0 if n j = 0 or k j = 0); positivity 1 ≤ k j ≤ n j is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frac",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n as the real quotient (k : ℝ) / (n : ℝ) for arbitrary natural numbers k and n. The definition assumes nothing about k or n (so Lean evaluates (k : ℝ) / 0 = 0 when n = 0); the bounds 1 ≤ k j ≤ n j are imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum T f as (T.charpoly.roots.map f).sum for any matrix T : Matrix ι ι ℝ on a finite decidable index type ι and any function f : ℝ → ℝ. The definition assumes neither symmetry of T nor splitting of T.charpoly over ℝ; symmetry is imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray (and by the Hermitian hypothesis in SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralSum_trace)."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.EntryCondition",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that for every ε > 0, (∑ i, ∑ l, if ε * √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) < |A j i l| then A j i l ^ 2 else 0) / (n j : ℝ) tends to 0 as j → ∞. The definition itself imposes no bounds on n j or k j (allowing Lean's x / 0 = 0 when n j = 0); 1 ≤ k j ≤ n j is imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowCondition",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that (∑ i, |SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i - s|) / (n j : ℝ) tends to 0 as j → ∞. The definition assumes nothing on n j or s (allowing Lean's x / 0 = 0 if n j = 0); n j ≥ 1 is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and s > 0 by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray in SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy A i as ∑ l : Fin n, A i l ^ 2 for any real n × n matrix A and row index i : Fin n. The definition imposes no symmetry or zero-diagonal assumption on A; those properties are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.WeakLimit",
+      "discipline": "stat-ml",
+      "canonical_reference": "G. W. Anderson, A. Guionnet, and O. Zeitouni, An Introduction to Random Matrices (Cambridge University Press, 2010), Section 2.1.1; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that for every bounded continuous function f : ℝ →ᵇ ℝ, SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb k (fun j S => ∫ x, f x ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical (k j) (A j) S) (∫ x, f x ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s) holds. The definition assumes nothing on n, k, A, or s (so Lean's Bochner integral could return 0 on a non-integrable pair if s ≤ 0 or k j = 0); 1 ≤ k j ≤ n j and s > 0 are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray in SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle",
+      "discipline": "stat-ml",
+      "canonical_reference": "E. P. Wigner, \"On the Distribution of the Roots of Certain Symmetric Matrices\", Annals of Mathematics, Vol. 67, No. 2 (1958), pp. 325-327; G. W. Anderson, A. Guionnet, and O. Zeitouni, An Introduction to Random Matrices (Cambridge University Press, 2010), Section 2.1.1; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s as volume.withDensity (fun x => ENNReal.ofReal (√(4 * s - x ^ 2) / (2 * Real.pi * s))) for any real s. Because Real.sqrt returns 0 on nonpositive arguments, the density vanishes outside (-2√s, 2√s) when s > 0; the definition itself assumes no sign on s (if s ≤ 0, 4 * s - x ^ 2 ≤ 0 so √(4 * s - x ^ 2) = 0, and at s = 0 Lean also evaluates x / 0 = 0, yielding the zero measure), while s > 0 is imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray and α ∈ Set.Ioo 0 1 by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical",
+      "discipline": "stat-ml",
+      "canonical_reference": "G. W. Anderson, A. Guionnet, and O. Zeitouni, An Introduction to Random Matrices (Cambridge University Press, 2010), Section 2.1.1; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical k A S as (k : ℝ≥0∞)⁻¹ • ((SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix k A S).charpoly.roots.map Measure.dirac).sum for any k : ℕ, matrix A, and finset S. The definition imposes no hypothesis on k, S.card, or symmetry of A (if k = 0 then (0 : ℝ≥0∞)⁻¹ = ⊤ in Lean); k j ≥ 1 is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and symmetry of A j by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix k A S as (SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A).submatrix Subtype.val Subtype.val on the subtype ↥S. The definition imposes no hypothesis on k, n, S.card, or symmetry of A, and indexes the principal submatrix by ↥S rather than Fin S.card; 1 ≤ k j ≤ n j is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A as (√(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n))⁻¹ • A for any k : ℕ and real n × n matrix A. The definition assumes nothing about k or n (so Lean yields 0⁻¹ = 0 if k = 0 or n = 0); 1 ≤ k j ≤ n j is imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.ConvergesInProb",
+      "discipline": "stat-ml",
+      "canonical_reference": "P. Billingsley, Probability and Measure (3rd ed., Wiley, 1995), Section 20; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that for every ε > 0, SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb (k j) {S | ε < |W j S - c|} tends to 0 as j → ∞. The definition imposes no hypothesis on n j or k j; 1 ≤ k j ≤ n j is imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability and SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb k B as SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean k (B.indicator 1) for any k : ℕ and set B : Set (Finset (Fin n)). The definition imposes no hypothesis on k or n (so if k > n, n.choose k = 0 and Lean's real division by 0 evaluates to 0); k j ≤ n j is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean k f as (∑ S ∈ (Finset.univ : Finset (Fin n)).powersetCard k, f S) / (n.choose k : ℝ) for any k : ℕ and f : Finset (Fin n) → ℝ. The definition imposes no bound k ≤ n (if k > n, powersetCard is empty and n.choose k = 0, giving 0 / 0 = 0 in Lean); 1 ≤ k j ≤ n j is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure bundling four fields on sequences n, A, and a real number s: (A j).IsSymm for all j, A j i i = 0 for all j and i, 0 < s, and Filter.Tendsto (fun j => (A j * A j).trace / (n j : ℝ)) atTop (𝓝 s). The structure itself does not constrain n j (so Lean evaluates x / 0 = 0 if n j = 0); n j ≥ 1 is imposed alongside it by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure bundling four fields on sequences n, k : ℕ → ℕ: ∀ j, 1 ≤ k j, ∀ j, k j ≤ n j, Filter.Tendsto k atTop atTop, and Filter.Tendsto (fun j => SemicircleCriterionSparseRandomPrincipalSubmatrices.frac (k j) (n j)) atTop (𝓝 0). Together one_le and le imply 1 ≤ n j for every j."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower k A p as SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum (SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk k A) (fun x => |x| ^ p) / (k : ℝ). The definition assumes nothing on k, n, A, or p (so Lean evaluates x / 0 = 0 if k = 0 and 0 ^ 0 = 1 if p = 0); 1 ≤ k j ≤ n j, symmetry, and 2 < p are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray, and theorem hypotheses such as in SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk k A as √(SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n) • A for any k : ℕ and real n × n matrix A. The definition imposes no hypothesis on k or n (if n = 0 then frac k 0 = 0 and √0 = 0 in Lean); 1 ≤ k j ≤ n j is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower k A p as SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 / (k : ℝ) * ∑ i, ∑ l, |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p. The definition assumes nothing on k, n, A, or p (allowing Lean's x / 0 = 0 if k = 0 or n = 0); 1 ≤ k j ≤ n j and 2 < p (or 2 * m with m ≥ 2) are imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion and SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment s p as ∫ x, |x| ^ p ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle s for arbitrary real s and p. The definition imposes no bounds on s or p (if the integrand is not integrable, Lean's Bochner integral returns 0); s > 0 and 2 < p are imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray and theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment k A p S as ∫ x, |x| ^ p ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical k A S for arbitrary k, A, p, S. The definition imposes no bounds on k, n, A, p, or S (if k = 0, empirical has ⊤ weight and Lean's Bochner integral may evaluate to 0); 1 ≤ k j ≤ n j, symmetry, and 2 < p are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsArray, and theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleEntryPower k A p S as (∑ i ∈ S, ∑ l ∈ S, |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p) / (k : ℝ). The definition assumes nothing on k, n, A, p, or S (allowing Lean's x / 0 = 0 when k = 0 or n = 0); 1 ≤ k j ≤ n j and 2 < p (or 2 * m) are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition and SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.RowsBounded",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that ∃ K : ℝ, ∀ j i, SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy (A j) i ≤ K. The definition places no sign constraint on K (though rowEnergy is a sum of squares, so any witnessing K is nonnegative whenever n j ≥ 1)."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Assertions) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent k A p t as SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 * ∑ i, ∑ l, if i < l then 1 - Real.exp (-2 * t * |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p / (k : ℝ)) else 0. The definition imposes no bounds on k, n, p, or t (allowing Lean's x / 0 = 0 if k = 0 or n = 0); 1 ≤ k j ≤ n j, 2 < p (or 2 * m), and 0 < t are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace and SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Assertions) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.truncatedMass k A p as SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 * ∑ i, ∑ l, if i < l then min 1 (|SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k A i l| ^ p / (k : ℝ)) else 0. The definition assumes nothing on k, n, or p (so Lean evaluates x / 0 = 0 when k = 0 or n = 0); 1 ≤ k j ≤ n j and 2 < p are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum k E ν m w S as ⨅ θ : ℕ → ℝ, SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss k E ν m w S θ. The definition imposes no hypotheses on k, E, ν, m, w, or S (if the range is not bounded below, Lean's iInf in ℝ returns 0); attainment as IsLeast of the range is proved in SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss k E ν m w S θ as ∑ i ∈ Finset.Icc 2 (m + 1), w i * SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ (1 - (i : ℤ)) * (SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i / (k : ℝ)). The definition imposes no bounds on k, n, d, m, w, E, ν, or S (if m = 0 the sum is empty and equals 0; if k = 0 or n = 0 then Lean evaluates x / 0 = 0 and 0 ^ (1 - (i : ℤ)) = 0); 1 ≤ k j ≤ n j, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite, and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight are imposed in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i as ∫ x, ∑ l, (SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x i l - x l) ^ 2 ∂ν. The definition assumes nothing on E or ν (if the integrand is not ν-integrable, Lean's Bochner integral returns 0); integrability is guaranteed under SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite ν (proved in SemicircleCriterionSparseRandomPrincipalSubmatrices.integrable_exit) in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery",
+      "discipline": "stat-ml",
+      "canonical_reference": "L. Landweber, \"An iteration formula for Fredholm integral equations of the first kind\", American Journal of Mathematics, Vol. 73, No. 3 (1951), pp. 615-624; non-stationary polynomial step-size variants in \"Accelerated Landweber methods based on co-dilated orthogonal polynomials\" (arXiv:1206.1950); stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery E S θ x recursively on i : ℕ by value 0 at i = 0 and recovery E S θ x i + θ i • (Eᵀ *ᵥ (SemicircleCriterionSparseRandomPrincipalSubmatrices.mask S *ᵥ (SemicircleCriterionSparseRandomPrincipalSubmatrices.mask S *ᵥ (E *ᵥ x) - E *ᵥ recovery E S θ x i))) at i + 1. The definition imposes no hypothesis on E, S, θ, or x; Eᵀ * E = 1 is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.mask",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.mask S as Matrix.diagonal (fun i : Fin n => if i ∈ S then 0 else 1) for any finset S : Finset (Fin n). The definition imposes no cardinality constraint on S."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum k E ν m w as ⨅ θ : ℕ → ℝ, SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss k E ν m w θ. The definition imposes no hypotheses on k, E, ν, m, or w (if the range is not bounded below, Lean's iInf in ℝ returns 0); attainment as IsLeast of the range is proved in SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss k E ν m w θ as ∑ i ∈ Finset.Icc 2 (m + 1), w i * SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ (1 - (i : ℤ)) * (SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean k (fun S => SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError E ν S θ i) / (k : ℝ)). The definition assumes nothing on k, n, d, m, w, E, or ν (so if m = 0, k = 0, n = 0, or k > n, Lean evaluates empty sums or division by 0 to 0); the frame, sampling, white-law, and weight hypotheses are imposed in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWhite",
+      "discipline": "stat-ml",
+      "canonical_reference": "R. Vershynin, High-Dimensional Probability (Cambridge University Press, 2018), Section 3.2; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure on a measure ν : Measure (Fin d → ℝ) requiring four fields: IsProbabilityMeasure ν, ∀ i, MemLp (fun x => x i) 2 ν, ∀ i, ∫ x, x i ∂ν = 0, and ∀ i l, ∫ x, x i * x l ∂ν = if i = l then 1 else 0. The structure imposes no positivity condition on d (when d = 0, Fin 0 is empty and any probability measure satisfies the universal fields vacuously); 1 ≤ d j is imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum α m w as ⨅ t : ℕ → ℝ, SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w t for arbitrary α : ℝ, m : ℕ, and w : ℕ → ℝ. The definition imposes no bounds on α, m, or w (if the range is not bounded below, Lean's iInf in ℝ returns 0); attainment as IsLeast of the range under α ∈ Set.Ioo 0 1 and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w is proved in SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.limitLoss α m w t as ∑ i ∈ Finset.Icc 1 m, w (i + 1) * α ^ 2 / (1 - α) ^ (2 * i) * ∫ y, SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct t i y ^ 2 ∂SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle (α * (1 - α)). The definition assumes nothing on α, m, w, or t (if α = 1 then Lean evaluates x / 0 = 0; if m = 0 the sum is 0; if α * (1 - α) ≤ 0 then semicircle yields the zero measure); α ∈ Set.Ioo 0 1 and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct t i y as ∏ b ∈ Finset.Icc 1 i, (y - t b) for any t : ℕ → ℝ, i : ℕ, and y : ℝ. For i = 0, Finset.Icc 1 0 is empty and the product equals 1; no hypothesis is placed on t, i, or y."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure on m : ℕ and w : ℕ → ℝ requiring three fields: 2 ≤ m, ∀ i ∈ Finset.Icc 2 (m + 1), 0 ≤ w i, and 0 < w (m + 1). Values of w outside Finset.Icc 2 (m + 1) are unconstrained."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq",
+      "discipline": "stat-ml",
+      "canonical_reference": "W. Rudin, Principles of Mathematical Analysis (3rd ed., McGraw-Hill, 1976), Chapter 3; stated in Section 1 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.IsBoundedSeq u as ∃ K : ℝ, ∀ j : ℕ, |u j| ≤ K for any real sequence u : ℕ → ℝ."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray E as E * Eᵀ - ((d : ℝ) / (n : ℝ)) • 1 for any real n × d matrix E. The definition assumes nothing on n, d, or E (so Lean evaluates (d : ℝ) / 0 = 0 if n = 0); 1 ≤ d j < n j, orthonormal columns, and constant diagonal are imposed by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame",
+      "discipline": "stat-ml",
+      "canonical_reference": "R. B. Holmes and V. I. Paulsen, \"Optimal frames for erasures\", Linear Algebra and its Applications, Vol. 377 (2004), pp. 31-51 (and \"Frames, Graphs and Erasures\", arXiv:math/0406134); stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure on n, d : ℕ → ℕ, E : ∀ j, Matrix (Fin (n j)) (Fin (d j)) ℝ, and α : ℝ requiring six fields: ∀ j, 1 ≤ d j, ∀ j, d j < n j, ∀ j, (E j)ᵀ * E j = 1, ∀ j i, (E j * (E j)ᵀ) i i = (d j : ℝ) / (n j : ℝ), Filter.Tendsto (fun j => (d j : ℝ) / (n j : ℝ)) atTop (𝓝 α), and α ∈ Set.Ioo (0 : ℝ) 1. The fields one_le and lt together guarantee n j ≥ 2 for every j."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Assertions) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss k E α m as SemicircleCriterionSparseRandomPrincipalSubmatrices.frac k n ^ 2 / (k : ℝ) * ∑ u, ∑ v, if u = v then 0 else SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v. The definition assumes nothing on k, n, d, E, α, or m (allowing Lean's x / 0 = 0 when k = 0 or n = 0); 1 ≤ k j ≤ n j, α ∈ Set.Ioo 0 1, and 2 ≤ m are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight in SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Erasure model) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v as |SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled k (SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray E) u v| ^ (2 * m) * (α ^ 2 + |(E * Eᵀ) u v| ^ 2). The definition imposes no hypothesis on k, n, d, E, α, m, or u ≠ v (if k = 0 or n = 0 then scaled evaluates to 0 via Lean's division by 0); distinctness u ≠ v is enforced in SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPairLoss and SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss, while sampling, frame, and weight bounds are imposed in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Assertions) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor α m w as w (m + 1) / (1 - α) ^ (2 * m) for arbitrary α : ℝ, m : ℕ, and w : ℕ → ℝ. The definition imposes no bounds on α, m, or w (if α = 1 and m ≥ 1, Lean evaluates x / 0 = 0); α ∈ Set.Ioo 0 1 and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight m w are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame and theorem hypotheses such as SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Assertions) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss k E α m S as (∑ u ∈ S, ∑ v ∈ S, if u = v then 0 else SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss k E α m u v) / (k : ℝ). The definition imposes no hypothesis on k, n, d, E, α, m, or S (allowing Lean's x / 0 = 0 if k = 0 or n = 0); sampling, frame, and weight hypotheses are supplied in theorems such as SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.SmallJumps",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work; stated in Section 1 (Assertions) of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that Filter.Tendsto (fun t : ℝ => Filter.limsup (fun j => ENNReal.ofReal (SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent (k j) (A j) p t)) Filter.atTop) (𝓝[>] 0) (𝓝 0). Taking the inner limsup in ENNReal allows unbounded sequences to have limsup ⊤; the definition itself imposes no bounds on n, k, A, or p, which are supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling, SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame, and SemicircleCriterionSparseRandomPrincipalSubmatrices.IsWeight in SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion."
+    },
+    {
+      "decl": "SemicircleCriterionSparseRandomPrincipalSubmatrices.IsTight",
+      "discipline": "stat-ml",
+      "canonical_reference": "P. Billingsley, Convergence of Probability Measures (2nd ed., Wiley, 1999), Section 1; stated in Section 1 and Section 10 of the proof.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "States that Filter.Tendsto (fun R : ℝ => Filter.limsup (fun j => SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb (k j) {S | R < W j S}) Filter.atTop) Filter.atTop (𝓝 0). This is one-sided upper-tail tightness matching the paper's definition for nonnegative sequences; the definition itself imposes no nonnegativity hypothesis on W or bounds on n, k, while 1 ≤ k j ≤ n j is supplied by SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling and nonnegativity of the arguments holds in SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion and SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight."
+    }
+  ],
+  "shipped_source_files": 78
+}

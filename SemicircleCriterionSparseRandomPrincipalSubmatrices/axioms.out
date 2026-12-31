@@ -1,0 +1,3254 @@
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semicircle_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_in_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.optima_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_bounded_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness_criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_expansion_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pairs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sparse_restrictions_and_erased_frames' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bd.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bd.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bd.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.kap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bdd.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bo.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bo.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Bo.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.CL.affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.CL.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.CL.fun_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.CL.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.CL.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.CL.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.isRedF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.mean_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.pow_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.trunc_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Conds.trunc_isRedF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.DD_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.DD_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.loss_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.r_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.r_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.r_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.term_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Dat.OK.term_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.abs_lam_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.fn_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.fn_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.fn_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.fn_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.fn_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.lam_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.norm_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.opLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.parseval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.quad_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.quad_fn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.quad_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.quad_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.rowE_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.rowE_fn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.spectralSum_fn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Eig.spectralSum_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Fb_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.HH_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.HH_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.a_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.a_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.isArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.pos_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.rowCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.rowEnergy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.rowsBounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.spectralCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsFrame.tendsto_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsPar.le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.diag_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.kerK' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.nz_B' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.nz_Nm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.nz_u' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.qq_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.sum_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRed.trace_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRedF.conds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRedF.fun_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRedF.moment_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRedF.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRedF.toRed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsRedF.trace_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.frac_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.frac_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.n_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.IsSampling.shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.KK_le_mm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.KK_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.KK_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.La_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.ball' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.imp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.of_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.of_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Likely.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lim.comp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lim.r' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lo.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lo.bo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lo.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lo.of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Lo.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Mo_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.NZ.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.NZ.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.NZ.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.NZ.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Nm_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_add_eps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_add_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_conj_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_gramw_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_interp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_iso_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_le_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_le_of_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_le_op' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_le_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_le_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_niso_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_pad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_pad_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_sqrt_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Np_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Null.kap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Null.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Null.tendsto_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Null.tendsto_sq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.OpLe.add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.OpLe.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.OpLe.neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.OpLe.sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Pert.add_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.QQ_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.RR_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Rare.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.Good.mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.ab_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.ab_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.am_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.am_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.am_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.am_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.big_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.col_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.col_dot_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.col_dot_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.gr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.gr_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.gr_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.gramw_col' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.gramw_q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.grt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.grt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.grt_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.ind_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.ind_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.inv_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.kept_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.noise_dom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.noise_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.pw_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.pw_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.q_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.rt_mul_rt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.rt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.rt_sg_rt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.rt_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.sg_contr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.sg_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.spec_pad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.sum_col_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.SD.tr_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.bulkMoment_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.bulkMoment_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.convergesInProb_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.empirical_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.empirical_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.entryCondition_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.entryPower_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.entryPower_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.exitError_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.exitError_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.frac_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.frac_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.frameArray_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.frameArray_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isArray_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isBoundedSeq_alternating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isFrame_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isSampling_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isTight_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isWeight_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.isWhite_gauss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.jumpExponent_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.jumpExponent_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.limitLoss_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.limitLoss_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.limitOptimum_attained_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.limitOptimum_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.limitOptimum_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.mask_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.mask_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.meanPairLoss_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.meanPairLoss_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_criterion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_decomposition_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_in_probability_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.moment_laplace_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_convergesInProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_entryCondition_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isArray_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isBoundedSeq_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isFrame_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isSampling_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isTight_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isWeight_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_isWhite_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_rowCondition_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_rowsBounded_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_smallJumps_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_spectralCondition_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.not_weakLimit_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.optima_attained_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.pairLoss_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.pairLoss_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.recovery_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.recovery_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.rootProduct_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.rootProduct_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.rowCondition_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.rowEnergy_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.rowEnergy_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.rowsBounded_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleEntryPower_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleEntryPower_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleLoss_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleLoss_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleMatrix_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleMatrix_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleMean_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleMean_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleMoment_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleMoment_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_expansion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_expansion_of_tight_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleOptimum_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.samplePairLoss_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.samplePairLoss_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleProb_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sampleProb_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.scaled_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.scaled_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.semicircle_criterion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.semicircle_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.semicircle_ne_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedLoss_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedLoss_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_bounded_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_expansion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sharedOptimum_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.shrunk_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.shrunk_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.smallJumps_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.sparse_restrictions_and_erased_frames_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralCondition_walsh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralPower_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralPower_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralSum_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralSum_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.spectralSum_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.tightness_criterion_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.topFactor_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.topFactor_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.truncatedMass_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.truncatedMass_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.truncatedMass_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.walsh_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sanity.weakLimit_quantile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.B0_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.B0_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.B0_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.Br_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.Br_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.C_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.C_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.C_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.C_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.G_ent_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.G_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.K_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.abs_band_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.abs_big_diag_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.band_symm'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.bg_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.bo_Br' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.bo_R2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.cost_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.cut_sq_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.cut_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.dgn_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.dgn_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.ent_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.entry_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.entry_lim_seq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.hub_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.hub_rate_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.k_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.keep_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.le_G' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.lo_B0' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.lo_R1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.lo_niso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.lo_sm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.low_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.low_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.low_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.low_symm_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.mark_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.mark_rare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.mid_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.niso_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.pw_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.pw_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.pw_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.q_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.rank_B0_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.rank_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.rest_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.rest_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.spectral_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.sq_units' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.tail_spec_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.tr_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sep.two_band_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.bulk_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.compare' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.cut_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.inProb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.je_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.jump_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.la_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Seq.tight_of_jump' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Shape.roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sm.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sm.bd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sm.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Sm.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Ze_le_Mo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.Ze_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_add_rpow_eps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_add_rpow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_add_rpow_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_clip_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_cut_diag_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_cut_entry_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_ent_le_op' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_exp_neg_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_le_one_of_mem_roots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_lift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_rpow_eq_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_rpow_le_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_sampleMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_sub_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.abs_zero_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.add_pow_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.add_pow_of_mul_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.add_rk1_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.add_three_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.all_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.amp_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.amp_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.angleMass_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.angleMass_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.angleMass_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.apK_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.back_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.back_close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.back_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.band_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.band_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.band_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bd_gr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bd_pw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bdd_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bdd_cont_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_avg1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_card_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_count_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_diff_avg1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_eq_sampleMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_erase_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_foldl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_keepProd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_mem_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_mem_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_sq_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_sq_list' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_sq_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_sum_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_trace_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_trace_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_var_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bern_var_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bigEnt_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.block_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.block_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bo_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bounded_of_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bounded_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.bulkMoment_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.card_nb_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.card_others_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.card_supersets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_smom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.chi_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.choose_pos'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.clip_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.clip_mean_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.clip_mean_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.clip_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.clip_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.clip_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.conds_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.conds_of_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.conds_of_weakLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.convergesInProb_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.convergesInProb_of_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.convexOn_abs_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.convexOn_cmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.convexOn_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.convexOn_excess' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cubic_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_ent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_inv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_le_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_of_po' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_of_ze' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cut_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.cutoff_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.deg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.del_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dg_contr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dg_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.diag_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.diag_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.diag_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.diag_var' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dist2_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dist2_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dist2_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dist2_submatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dist2_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.dot_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.edges_lo' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.edges_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.empirical_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.energy_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.energy_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.ent_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.entryPower_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.entry_le_pp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.erase_insert_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.even_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.even_pow_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exc_le_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exc_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exc_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_compress' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_delta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_eig' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_exc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_hadamard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_pair_vec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_poly_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_size_above' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_small_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exists_small_rpow'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exitError_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exit_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exit_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exit_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exp_le_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exp_lt_one'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.exp_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.expansion_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fC_abs_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fC_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fC_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fC_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fC_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fC_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fM_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fM_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.factor_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.factor_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fast_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fin_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fnSample_mat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fnSample_op' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fnSample_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fnSample_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fn_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fn_supp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.foldl_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.foldl_indep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fourth_forces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fourth_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frac_eq_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frac_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frac_one_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frac_pos'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frac_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray_off' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frameArray_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_conds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_op' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_opLe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_sep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_seq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.frame_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.fun_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gE_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gauss_isWhite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.geom_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramS_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramS_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gram_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramw_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramw_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramw_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramw_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.gramw_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.half_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.half_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.inProb_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.incP_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.incP_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.incP_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.incP_two_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.incP_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.ind_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integrableOn_Ioc_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integrable_exit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_bump_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_empirical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_empirical'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_empirical_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_multiset_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_quantile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_semicircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_sq_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_sq_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_sqrt_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_sqrt_mul_id' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.integral_sqrt_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isLeast_of_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isProbabilityMeasure_semicircle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isSymm_mul_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isSymm_mul_tr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isSymm_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isSymm_tr_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isTight_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isTight_of_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.isWhite_gaussian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_hub'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.iso_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.je_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.jensen_cond' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.jensen_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.jensen_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.jensen_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.jumpExponent_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.jumps_of_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.k_le_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.kappa_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.keepProd_anti' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.keepProd_insert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.keepProd_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.keepProd_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.kept_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.kept_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.kept_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.kept_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.la_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lam_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.laplace_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.laplace_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lay_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lay_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.layer_cake' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.levelSum_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_pad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lift_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lim_of_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.limitOptimum_quarter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.limit_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.limit_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lin_le_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lo_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lo_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lo_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.loss_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_le_lay' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.low_topU' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.lower_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mD_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mask_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mask_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.massAngle_angleMass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.massAngle_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mass_bdd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mass_contra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mass_exponent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mass_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.master_bern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.master_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.meanPair_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_err' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_four_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_hub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_ite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_niso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_of_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_of_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_pad_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_pad_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_samplePair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_spectral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_sq_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mean_trace_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.memLp_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.memLp_recovery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mem_hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mem_keep' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mm_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mm_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.moment_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mulVec_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mul_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.mul_self_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.navg_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.navg_bern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.navg_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.navg_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.navg_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.navg_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.ne_of_mem_nb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.near_opt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.near_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nested_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.niso_term_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.noise_bern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nz_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nz_bern_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nz_le_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nz_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nz_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.nz_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.odd_pow_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.off_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.offd_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.offd_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_cut_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_of_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_pad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_pad_bigEnt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opLe_trunc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.opt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.others_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_band_sub_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_mulVec_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_mulVec_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_mulVec_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pad_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pairFrame_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pairFrame_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pairLoss_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pair_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pair_count_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pair_term' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.part_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.part_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pav_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pav_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pav_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pert_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pert_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pert_odd_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pert_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pert_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.phi_eq_gg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.phi_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.phi_sq_le'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pow_eq_gg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pow_erase_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pow_interp_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pow_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pow_le_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pow_sub_pow_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.power_mean_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.power_recursion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_add_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_convex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_of_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_perturb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.pp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prob_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prob_markov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prob_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prob_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prod_eq_zero'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prod_le_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prod_skip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.prod_sz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.proj_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.proj_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.proj_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.psi_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.psi_add_low' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.psi_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.q_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_eq_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_frame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_gramS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_gramw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_gramw_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_mul_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_mul_rk1_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_mul_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_mul_transpose_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_pow_even_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_pow_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_radius' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_rk1_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_rk1_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_rk1_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quad_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.quantile_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rank_add_le'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rank_eq_spectralSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rank_iso_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rareFrame_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rareFrame_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rareU_ne' depends on axioms: [propext, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_entryCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_frac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_frac_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_isFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_isSampling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_pair_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_shared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_size_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rare_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rate_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rec_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.recovery_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.res_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.res_zero_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.restrict_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.return_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.return_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.return_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rho_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rho_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rootP_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rootP_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rootP_monic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rootP_sq_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rootP_sq_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rootProduct_cont' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.root_int_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.root_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.root_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rosenthal_centered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rosenthal_psd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_cut_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_lift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_lift_le_op' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_shrunk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowE_trunc_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowEnergy_frameArray' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rowOn_dot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.row_pow_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.row_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rows_shrunk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rpow_interp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rpow_le_lin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rpow_le_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.rpow_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sD_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleLoss_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMatrix_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_cs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_eq_wt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_le_bern' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_mono_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_nested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_sum_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMean_sum_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleMoment_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleOptimum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePairLoss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.samplePair_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sampleProb_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sample_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sample_err' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sample_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sample_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sample_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.scaled_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_abs_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_poly'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_sq_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.semi_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.seq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.setIntegral_Ioc_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedLoss_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sharedOptimum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.shared_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.shared_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.shrunk_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sinI_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sinI_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sinI_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sinI_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sinI_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.size_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.size_rate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.size_sandwich' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.size_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.skip_le' depends on axioms: [propext, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.skip_ne' depends on axioms: [propext, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sm_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sm_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sm_noise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sm_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sm_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sm_removed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smallJumps_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smom_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smom_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smom_even_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smom_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smom_rec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.smom_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spec_diff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spec_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralPower_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_avg_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_compress_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_direct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_eq_of_trace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_eq_trace_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_eq_trace_cfc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_fadd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_fmul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_fsub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_mul_transpose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_pad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_perturb' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_sample_univ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_smul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_smul_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_submatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.spectralSum_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sq_bern_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sq_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sq_sum_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.submatrix_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_diag_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_diagonal_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_entry_le_Np' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_entry_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_ind_powersetCard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_mono_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_pad_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_quad_basis_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_quad_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_rowE_lift_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_row_le_Np' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_rpow_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_rpow_le_rpow_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_sq_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_sq_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_symm_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sum_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.swap_isHermitian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sz_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.sz_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.t_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tau_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tendsto_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tendsto_of_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tendsto_subseq_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tendsto_zero_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.test_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.three_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tight_jumps' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tight_of_po' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tight_opt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.tightness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.topFactor_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.topU_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.top_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.top_pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.top_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_gramw'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_gramw_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_gramw_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_mul_pow_comm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_nested' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_pad_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_pad_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_pow_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_unit_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trace_young' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trees_null' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_diag' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_dist_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_ent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_ent_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_ent_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_powers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_row_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_spec_level' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.trunc_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_cast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_iso_sub_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.two_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.up_scalar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.upper_loss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_cs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_mul_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.vav_swap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.visit_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.visit_vec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walshFrame_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walshFrame_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walshRows_gram' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walshRows_proj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_entryCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_entryPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_frac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_isFrame' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_isHadamard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_isSampling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_isTight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_sampleEntryPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_scaled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_scaled_abs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.walsh_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.weakLimit_back' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.weakLimit_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.weakLimit_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.weakLimit_of_conds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.weakLimit_quantile' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.weighted_lim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.white_quad' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.wt_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.young_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.ze_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SemicircleCriterionSparseRandomPrincipalSubmatrices.zpow_q' depends on axioms: [propext, Classical.choice, Quot.sound]
