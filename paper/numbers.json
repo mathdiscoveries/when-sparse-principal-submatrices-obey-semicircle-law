@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "orthogonality",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unit squared norm",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {}
+}
